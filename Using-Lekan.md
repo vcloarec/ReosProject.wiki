@@ -25,6 +25,6 @@ To delineate other watersheds, repeat the process.
 
 Note that if the downstream line is drawn in an existing automatically delineated watershed with the **same** raster DEM, the algorithm will use the previous calculation to delineate the new one, that why it is faster to delineate a subwatershed. There is no need to draw an estimated extent.
 
-
+There is also the possibility to use burning lines [[https://github.com/vcloarec/ReosProject/blob/master/images/burningLine.png]]. With these lines, the DEM level will be burnt on the line; that is to say, the level on each point will be interpolated between the level of the extremity of the burning line. This could be useful, for example, to go through road embankments, DEM imprecision or errors.
 
 

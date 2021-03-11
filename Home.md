@@ -1,4 +1,5 @@
 Welcome to the Reos Project wiki!
 
+[[Lekan|Using-Lekan]]
 
-[Delineating watershed](https://github.com/vcloarec/ReosProject/wiki/Using-Lekan#delineating-watershed-automatically-from-a-dem)
+- [[Delineating watershed|Using-Lekan#delineating-watershed-automatically-from-a-dem]]
