@@ -1,4 +1,18 @@
-# Delineating watershed automatically from a DEM
+# Working with GIS data
+
+Lekan is a stand-alone application that used QGIS as a map engine in the back-end. It allows the user to take advantage of QGIS's asset for displaying a map. The supported layers type are almost the type supported by QGIS. The main formats of vector layers, raster layers and mesh layers are supported for displaying.
+
+To load GIS layers in Lekan, two possibilities :
+
+- Load a QGIS project [[https://github.com/vcloarec/ReosProject/blob/master/images/openQGISProject.svg|width=24px]] : layers linked to the project will be displayed with the same styling as defined in QGIS
+- Load layers one by one. Layers can be styling using the layer properties windows.
+
+When saving the Lekan project, GIS layers loaded and styled will persist.
+
+# Delinate watershed
+
+## Delineate watershed automatically from a DEM
+
 Lekan allows delineating automatically watershed from a raster DEM.
 
 [[https://github.com/vcloarec/ReosProject/blob/master/delineate_r.gif]]
@@ -27,4 +41,6 @@ Note that if the downstream line is drawn in an existing automatically delineate
 
 There is also the possibility to use burning lines [[https://github.com/vcloarec/ReosProject/blob/master/images/burningLine.png]]. With these lines, the DEM level will be burnt on the line; that is to say, the level on each point will be interpolated between the level of the extremity of the burning line. This could be useful, for example, to go through road embankments, DEM imprecision or errors.
 
+# The watershed tree
 
+# Longitudinal profile
