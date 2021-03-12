@@ -9,7 +9,7 @@ To load GIS layers in Lekan, two possibilities :
 
 When saving the Lekan project, GIS layers loaded and styled will persist.
 
-# Delinate watershed
+# Delineate watershed
 
 ## Delineate watershed automatically from a DEM
 
@@ -40,6 +40,16 @@ To delineate other watersheds, repeat the process.
 Note that if the downstream line is drawn in an existing automatically delineated watershed with the **same** raster DEM, the algorithm will use the previous calculation to delineate the new one, that why it is faster to delineate a subwatershed. There is no need to draw an estimated extent.
 
 There is also the possibility to use burning lines [[https://github.com/vcloarec/ReosProject/blob/master/images/burningLine.png]]. With these lines, the DEM level will be burnt on the line; that is to say, the level on each point will be interpolated between the level of the extremity of the burning line. This could be useful, for example, to go through road embankments, DEM imprecision or errors.
+
+## Delineate watershed manually
+
+It is also possible to delineate watershed manually, drawing a polygon with the mouse.
+
+Choose the mode "Manual delineating", then use the map tool "Draw watershed manually" [[https://github.com/vcloarec/ReosProject/blob/master/images/delineateWatershed.svg|width=24px]] on the same windows.
+
+Draw the polygon of the watershed delineating and right-click when finished. As Lekan needs to know the watershed's outlet point, click where this outlet is to terminate the digitizing. Then validation of the watershed is possible in the delineating windows. This validation will send this new watershed to the watershed tree.
+
+It is also possible to edit an existing watershed with the map tool "Edit watershed manually" [[https://github.com/vcloarec/ReosProject/blob/master/images/editWatershed.svg|width=24px]]. This edition is also possible for automatically delineated watersheds.
 
 # The watershed tree
 
