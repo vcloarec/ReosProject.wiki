@@ -65,4 +65,12 @@ It is also possible to edit an existing watershed with the map tool "Edit waters
 
 # The watershed tree
 
+[[/images/watershedTree.gif|width=500px]]
+
+The watershed tree is the place where the user can access watersheds and associated functionalities. Watersheds are organized in a watershed / sub-watershed hierarchy, that is, subwatersheds are children of containing watershed. This tree also includes the residual watersheds that are the remaining area next to subwatersheds.
+
+Right-click on a watershed gives access to functionalities.
+
+Watershed can also be selected from the map using the tool "Select watershed on the map" [[https://github.com/vcloarec/ReosProject/blob/master/images/selectWatershed.svg|width=24px]]. Right-click also gives access to functionalities.
+
 # Longitudinal profile
