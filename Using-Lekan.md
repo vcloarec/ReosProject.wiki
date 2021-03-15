@@ -1,3 +1,5 @@
+Lekan is a stand-alone application that helps for hydrological analysis. This tool can be download [[here|https://www.reos.site/en/reos-project/download/]] only for the Windows platform for now).
+
 # Working with GIS data
 
 Lekan is a stand-alone application that used QGIS as a map engine in the back-end. It allows the user to take advantage of QGIS's asset for displaying a map. The supported layers type are almost the type supported by QGIS. The main formats of vector layers, raster layers and mesh layers are supported for displaying.
@@ -79,7 +81,7 @@ Watershed can also be selected from the map using the tool "Select watershed on 
 
 The window Longitudinal profile, opened with the button [[https://github.com/vcloarec/ReosProject/blob/master/images/longProfile.svg|width=24px]] of the watershed tree, allows the user to work on the longitudinal profile of each watershed.
 
-When delineating watershed automatically, the algorithm also defines the longest hydraulic path of the watershed. Here the user can edit this path with the following tools :
+When delineating watershed automatically, the algorithm also defines the longest hydraulic path of the watershed. Here the user can edit this path with the following tools:
 
 - [[https://github.com/vcloarec/ReosProject/blob/master/images/drawStreamLine.svg|width=24px]] Draw the flow path on the map, with the mouse
 - [[https://github.com/vcloarec/ReosProject/blob/master/images/editStreamLine.svg|width=24px]] Edit the flow path on the map, with the mouse (move, insert, remove vertices)
@@ -88,7 +90,7 @@ When delineating watershed automatically, the algorithm also defines the longest
 
 On this window's plot, the blue curve represents the current DEM projection on the flow path, which is the longitudinal profile defined by the current DEM. 
 
-Because there are too many points and this profile is often too irregular, the user has to define a theoretical longitudinal profile that will be used to estimate :
+Because there are too many points and this profile is often too irregular, the user has to define a theoretical longitudinal profile that will be used to estimate:
 
 - the average slope of the watershed
 - the length of the longest path
@@ -98,9 +100,35 @@ These parameters are used to estimate the concentration time (see below).
 
 The grey lines on the plot represent this theoretical profile. By default, ii is a simple line that links the extremity points of the DEM profile.
 
-The tools available to defined the theoretical profile are :
+The tools available to defined the theoretical profile are:
 
 - [[https://github.com/vcloarec/ReosProject/blob/master/images/drawProfile.svg|width=24px]] Draw the profile on the plot
 - [[https://github.com/vcloarec/ReosProject/blob/master/images/editProfile.svg|width=24px]] Edit the profile on the plot (move, insert, remove vertices)
 
 It is also possible to edit or add vertices in the tab on the right.
+
+# Concentration time
+
+[[/images/concentrationTime.png|width=400px]]
+
+The window Concentration Time, opened with the button [[https://github.com/vcloarec/ReosProject/blob/master/images/concentrationTimeWatershed.svg|width=24px]] of the watershed tree, allows the user to calculate the concentration time of each watershed.
+
+**Important note:** The parameters related to the longitudinal profile used to calculate the concentration will not be automatically calculated if the longitudinal profile window is not opened before. This a principle to "force" the user to check the longitudinal profile before this calculation. This principle is often applied in Lekan, also for the concentration time: if this window is not opened, the concentration time parameter will not be valid elsewhere. Lekan should not be a "black box"; the user has to know what is going on and control the process.
+
+The user can override parameters on the top that are derived from the delineating and the longitudinal profile.
+
+The tab contains all the available formulas (if you want more, fill an issue [[here|https://github.com/vcloarec/ReosProject/issues]] ) with the calculated value. Red ones are the formulas for which at least one parameter is outside the formula's validity domain. The red formulas are unchecked by default, but the user can check them to consider them.
+
+On the bottom, the user must choose how the concentration time is retained:
+
+- minimum checked value
+- maximum checked formula
+- average value from the checked formula
+- the chosen formula, to select it, the user double-clicks on the formula in the tab, the chosen one will have a green background
+
+There are also convenient tools:
+
+- [[https://github.com/vcloarec/ReosProject/blob/master/images/selectAllFormula.svg|width=24px]] Check all formulas
+- [[https://github.com/vcloarec/ReosProject/blob/master/images/deselectAllFormula.svg|width=24px]] Uncheck all formulas
+- [[https://github.com/vcloarec/ReosProject/blob/master/images/selectValidFormula.svg|width=24px]] Check only valid formulas
+- [[https://github.com/vcloarec/ReosProject/blob/master/images/copySelected.svg|width=24px]] Copy to clipboard the checked results
