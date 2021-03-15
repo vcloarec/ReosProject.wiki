@@ -74,3 +74,33 @@ Right-click on a watershed gives access to functionalities.
 Watershed can also be selected from the map using the tool "Select watershed on the map" [[https://github.com/vcloarec/ReosProject/blob/master/images/selectWatershed.svg|width=24px]]. Right-click also gives access to functionalities.
 
 # Longitudinal profile
+
+[[/images/longitudinalProfile.gif]]
+
+The window Longitudinal profile, opened with the button [[https://github.com/vcloarec/ReosProject/blob/master/images/longProfile.svg|width=24px]] of the watershed tree, allows the user to work on the longitudinal profile of each watershed.
+
+When delineating watershed automatically, the algorithm also defines the longest hydraulic path of the watershed. Here the user can edit this path with the following tools :
+
+- [[https://github.com/vcloarec/ReosProject/blob/master/images/drawStreamLine.svg|width=24px]] Draw the flow path on the map, with the mouse
+- [[https://github.com/vcloarec/ReosProject/blob/master/images/editStreamLine.svg|width=24px]] Edit the flow path on the map, with the mouse (move, insert, remove vertices)
+- [[https://github.com/vcloarec/ReosProject/blob/master/images/drawToUpstream.svg|width=24px]] Draw the longest path automatically from downstream (return to default state)
+- [[https://github.com/vcloarec/ReosProject/blob/master/images/drawToDownstream.svg|width=24px]] Draw the longest path automatically from an upstream point chosen on the map
+
+On this window's plot, the blue curve represents the current DEM projection on the flow path, which is the longitudinal profile defined by the current DEM. 
+
+Because there are too many points and this profile is often too irregular, the user has to define a theoretical longitudinal profile that will be used to estimate :
+
+- the average slope of the watershed
+- the length of the longest path
+- the drop
+
+These parameters are used to estimate the concentration time (see below).
+
+The grey lines on the plot represent this theoretical profile. By default, ii is a simple line that links the extremity points of the DEM profile.
+
+The tools available to defined the theoretical profile are :
+
+- [[https://github.com/vcloarec/ReosProject/blob/master/images/drawProfile.svg|width=24px]] Draw the profile on the plot
+- [[https://github.com/vcloarec/ReosProject/blob/master/images/editProfile.svg|width=24px]] Edit the profile on the plot (move, insert, remove vertices)
+
+It is also possible to edit or add vertices in the tab on the right.

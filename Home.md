@@ -10,4 +10,5 @@ It is a free and open-source tool. Any help for this development is welcome (cod
 - [[Parameters|Using-Lekan#parameters]]
 - [[Delineate watershed|Using-Lekan#delineate-watershed]]
 - [[Watershed tree|Using-Lekan#the-watershed-tree]]
+- [[Longitudinal profile|Using-Lekan#longitudinal-profile]]
 
