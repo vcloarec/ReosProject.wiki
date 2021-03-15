@@ -122,9 +122,9 @@ The tab contains all the available formulas (if you want more, fill an issue [[h
 On the bottom, the user must choose how the concentration time is retained:
 
 - minimum checked value
-- maximum checked formula
-- average value from the checked formula
-- the chosen formula, to select it, the user double-clicks on the formula in the tab, the chosen one will have a green background
+- maximum checked value
+- average value from the checked value
+- chosen formula, to select it, the user double-clicks on the formula in the tab, the chosen one will have a green background
 
 There are also convenient tools:
 
