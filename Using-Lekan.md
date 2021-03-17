@@ -1,5 +1,18 @@
 Lekan is a stand-alone application that helps for hydrological analysis. This tool can be download [[here|https://www.reos.site/en/reos-project/download/]] only for the Windows platform for now).
 
+- [[Working with GIS data|Using-Lekan#working-with-gis-data]]
+- [[Parameters|Using-Lekan#parameters]]
+- [[Delineate watershed|Using-Lekan#delineate-watershed]]
+- [[Watershed tree|Using-Lekan#the-watershed-tree]]
+- [[Longitudinal profile|Using-Lekan#longitudinal-profile]]
+- [[Concentration time|Using-Lekan#concentration-time]]
+- [[Rainfall manager|Using-Lekan#rainfall-manager]]
+- [[Meteorological models|Using-Lekan#meteorological-models]]
+- [[Runoff manager|Using-Lekan#runoff-manager]]
+- [[Calculate runoff hydrographs|Using-Lekan#calculate-runoff-hydrographs]]
+
+
+
 # Working with GIS data
 
 Lekan is a stand-alone application that used QGIS as a map engine in the back-end. It allows the user to take advantage of QGIS's asset for displaying a map. The supported layers type are almost the type supported by QGIS. The main formats of vector layers, raster layers and mesh layers are supported for displaying.
@@ -132,3 +145,20 @@ There are also convenient tools:
 - [[https://github.com/vcloarec/ReosProject/blob/master/images/deselectAllFormula.svg|width=24px]] Uncheck all formulas
 - [[https://github.com/vcloarec/ReosProject/blob/master/images/selectValidFormula.svg|width=24px]] Check only valid formulas
 - [[https://github.com/vcloarec/ReosProject/blob/master/images/copySelected.svg|width=24px]] Copy to clipboard the checked results
+
+# Rainfall Manager
+
+need to be written
+
+# Meteorological models
+
+need to be written
+
+# Runoff manager
+
+need to be written
+
+# Calculate runoff hydrographs
+
+need to be written
+
