@@ -152,6 +152,8 @@ The rainfall manager is where the user can store rainfall data (gauged rainfall,
 
 All the rainfall manager data are saved on the disk under a specific file that is still the same with any project. This allows keeping rainfall from one project to others. When opening Lekan (new project or with an existing project), the rainfall manager load always the same file and this file is the last saved one. It is also possible to open another file, and then this one will be loaded by default for the next start of Lekan. But it is recommended to work with the same file to avoid bad reference to a rainfall if the user changes the file during editing a project.
 
+[[/images/rainfallTree.png]]
+
 The rainfall manager is a tree of different types of element:
 
 - Zone: this type represents a geographical zone (what the user wants: country, region...). A zone can contain other zones or stations.
