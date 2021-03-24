@@ -148,9 +148,44 @@ There are also convenient tools:
 
 # Rainfall Manager
 
+The rainfall manager is where the user can store rainfall data (gauged rainfall, IDF curves) and create synthetic rainfall.
+
+All the rainfall manager data are saved on the disk under a specific file that is still the same with any project. This allows keeping rainfall from one project to others. When opening Lekan (new project or with an existing project), the rainfall manager load always the same file and this file is the last saved one. It is also possible to open another file, and then this one will be loaded by default for the next start of Lekan. But it is recommended to work with the same file to avoid bad reference to a rainfall if the user changes the file during editing a project.
+
+The rainfall manager is a tree of different types of element:
+
+- Zone: this type represents a geographical zone (what the user wants: country, region...). A zone can contain other zones or stations.
+- Station: this type contains the rainfall data: gauged rainfalls, IDF curves and/or synthetic rainfalls
+- IDF curves: element that contains Intensity Duration curves
+- Intensity Duration Curve: parametric equation used to obtain the intensity of rainfall depending on its duration
+- Gauged rainfall: rainfall data with constant time step that can be filled manually by user or imported from a text file
+- Synthetic rainfall: rainfall that is designed depending on Intensity Duration curve(s) and/or other parameters
+
+Zones, stations and IDF curves elements are container of data. These elements are only defined by a name and a description (optional).
+
+## Intensity Duration Curve
+
+To define the intensity of rainfall depending on the duration, Lekan support, for now, two parametric equations :
+
+Montana : [[https://github.com/vcloarec/ReosProject/blob/master/images/formulas/idfMontana.svg|width=100px]]
+
+Sherman : [[https://github.com/vcloarec/ReosProject/blob/master/images/formulas/idfSherman.svg|width=100px]]
+
+For each of this formula, the user can create several duration intervals for which the parameters have to be entered. To add an interval, double-click on the green cross [[https://github.com/vcloarec/ReosProject/blob/master/images/add.svg|width=24px]].
+
+As for this formula, depending on who has evaluated the parameter, the unit time of the duration can be different from the intensity's unit time. The user can set the unit time for the entry and the unit time for the result corresponding to the parameters.
+
+## Gauged rainfall
+
+### Create and edit a gauged rainfall
+
 need to be written
 
-# Meteorological models
+### Import a gauges rainfall
+
+need to be written
+
+#  Meteorological models
 
 need to be written
 
