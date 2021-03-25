@@ -165,7 +165,11 @@ The rainfall manager is a tree of different types of element:
 
 Zones, stations and IDF curves elements are container of data. These elements are only defined by a name and a description (optional).
 
+All the items can be added through a the context menu after a right click on the tree.
+
 ## Intensity Duration Curve
+
+Intensity Duration curve doesn't have name but have a return period. This return period is used for displaying the curve in the rainfall tree. 
 
 To define the intensity of rainfall depending on the duration, Lekan support, for now, two parametric equations :
 
@@ -173,17 +177,27 @@ Montana : [[https://github.com/vcloarec/ReosProject/blob/master/images/formulas/
 
 Sherman : [[https://github.com/vcloarec/ReosProject/blob/master/images/formulas/idfSherman.svg|width=100px]]
 
-For each of this formula, the user can create several duration intervals for which the parameters have to be entered. To add an interval, double-click on the green cross [[https://github.com/vcloarec/ReosProject/blob/master/images/add.svg|width=24px]].
+For each of this formula, the variable 't' is the rainfall duration and the user can create several duration intervals for which the parameters (a, b, c, n ...) have to be entered. To add an interval, double-click on the green cross [[https://github.com/vcloarec/ReosProject/blob/master/images/add.svg|width=24px]].
 
-As for this formula, depending on who has evaluated the parameter, the unit time of the duration can be different from the intensity's unit time. The user can set the unit time for the entry and the unit time for the result corresponding to the parameters.
+[[/images/idCurve.png]]
+
+As for this formula, depending on who has evaluated the parameters, the unit time of the duration can be different from the intensity's unit time. The user can set the unit time for the entry and the unit time for the result corresponding to the parameters. Defaults are minute for entry duration and hour for intensity result (that is mm/hours).
 
 ## Gauged rainfall
 
-### Create and edit a gauged rainfall
+Gauged rainfall is rainfall with a constant time step with values from a rain gauge station or defined by the user as wanted.
 
-need to be written
+[[/images/gaugedRainfall.png]]
 
-### Import a gauges rainfall
+### Edit a gauged rainfall
+
+The reference time, that is date/time when the rainfall starts, has to be entered. The user must also define the time step.
+
+Then the user can enter value one by one or copy/paste in the tab. 
+
+The value can be the incremental height per time step or the intensity for each time step. If the intensity is chosen, the time unit has to be also set.
+
+### Import a gauged rainfall
 
 need to be written
 
