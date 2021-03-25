@@ -1,0 +1,10 @@
+[main]
+host = https://www.transifex.com
+
+[wiki-5.using-lekan-md]
+file_filter = i18n/Using-Lekan_<lang>.md
+minimum_perc = 0
+source_file = Using-Lekan.md
+source_lang = en_US
+type = GITHUBMARKDOWN
+
