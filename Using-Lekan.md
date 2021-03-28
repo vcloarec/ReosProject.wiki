@@ -199,7 +199,24 @@ The value can be the incremental height per time step or the intensity for each 
 
 ### Import a gauged rainfall
 
-need to be written
+It is also possible to import rainfall from a text file by pushing the corresponding button [[https://github.com/vcloarec/ReosProject/blob/master/images/importRainfall.svg|width=24px]].
+
+[[/images/importRainfall.png]]
+
+Once this window open, the first step is to choose a text file.
+
+If there are several columns in the files, it is necessary to choose one or many delimiters: choose or fill a delimiter and press [[https://github.com/vcloarec/ReosProject/blob/master/images/moveLeft.svg|width=24px]] to add it to the list of delimiters. To remove a delimiter, select or fill it and press [[https://github.com/vcloarec/ReosProject/blob/master/images/moveRight.svg|width=24px]].
+
+Then, set the line number of the header line (if none, set 0) and the line number corresponding to the data's beginning.
+
+The preview table allows the user to control the settings and to choose the field. Once the field is selected, pressing [[https://github.com/vcloarec/ReosProject/blob/master/images/moveRight.svg|width=24px]] under the field choice send the data in the rainfall tab. Here the user has to set :
+
+- name and description of the rainfall (description is optional)
+- the time step of the data
+- the reference time of the data, that is the date/time when the gauged rainfall start
+- the type value: height per time step (incremental) or the rainfall intensity, both have to be in millimeter
+
+In the end, the user has to choose a station where to import the rainfall (it is necessary to create this station before opening the import window).
 
 #  Meteorological models
 
