@@ -218,6 +218,26 @@ The preview table allows the user to control the settings and to choose the fiel
 
 In the end, the user has to choose a station where to import the rainfall (it is necessary to create this station before opening the import window).
 
+## Designed rainfall
+
+Lekan allows the possibility to designed specific rainfall with the following methods :
+
+- Chicago method
+- Double triangle method (Desbordes)
+
+### Chicago designed rainfall
+
+[[/images/chicagoRainfall.png]]
+
+This method is based on:
+
+- an Intensity Duration curve, the user can choose in from the existing one by pushing the button [[https://github.com/vcloarec/ReosProject/blob/master/images/intensityDurationCurve.svg|width=24px]]
+- a time step
+- a total duration.
+- an eccentricity coefficient, between 0 and 1, 0.5 is for a central peak.
+
+### Double triangle designed rainfall
+
 #  Meteorological models
 
 need to be written
