@@ -229,18 +229,45 @@ Lekan allows the possibility to designed specific rainfall with the following me
 
 [[/images/chicagoRainfall.png]]
 
-This method is based on:
+To designed this rainfall, the user has to set:
 
-- an Intensity Duration curve, the user can choose in from the existing one by pushing the button [[https://github.com/vcloarec/ReosProject/blob/master/images/intensityDurationCurve.svg|width=24px]]
+- an Intensity Duration curve, the user can choose from the existing one by pushing the button [[https://github.com/vcloarec/ReosProject/blob/master/images/intensityDurationCurve.svg|width=24px]]
 - a time step
-- a total duration.
+- a total duration
 - an eccentricity coefficient, between 0 and 1, 0.5 is for a central peak.
 
 ### Double triangle designed rainfall
 
+[[/images/doubleTriangleRainfall.png]]
+
+This rainfall is based on two duration: a total duration that is all the rain duration, and an intense duration that is a peak with a shorter duration. Those two duration are associated to a return periods that can be different, generally, the intense one is greater than the total one. The shape of this designed rainfall is a double triangle.
+
+To designed this rainfall, the user has to set:
+
+- a time step
+- an intense duration
+- a total duration
+- an Intensity Duration curve for the intense duration and another for the total duration, the user can choose them from the existing one by pushing the buttons [[https://github.com/vcloarec/ReosProject/blob/master/images/intensityDurationCurve.svg|width=24px]]
+- an eccentricity coefficient, between 0 and 1, 0.5 is for a central peak.
+
 #  Meteorological models
 
-need to be written
+A meteorological model is a set of associations between rainfall and watershed. To allow the user to organize his project with consistency, the meteorological model offers a way to group rainfall/watershed association. So, the meteorological model can be associated with a return period or a specific historical event.
+
+Pushing the meteorological model button [[https://github.com/vcloarec/ReosProject/blob/master/images/meteoModel.svg|width=24px]] of the watershed tree will open the meteorological model window :
+
+[[/images/meteoModel.png]]
+
+On the left, the rainfall tree is present with all the items (not editable). On the right, this is the watershed tree.
+
+First, the user has to select the current meteorological model on the top. The following tools are provided to manage the available meteorological model :
+
+- Add meteorological model [[https://github.com/vcloarec/ReosProject/blob/master/images/add.svg|width=24px]]
+- Duplicate a meteorological model [[https://github.com/vcloarec/ReosProject/blob/master/images/duplicateMeteoModel.svg|width=24px]]
+- Remove the current meteorological model [[https://github.com/vcloarec/ReosProject/blob/master/images/remove.svg|width=24px]]
+- Rename the current meteorological model [[https://github.com/vcloarec/ReosProject/blob/master/images/rename.svg|width=24px]]
+
+Once the user has selected the current meteorological model, dragging a rainfall item with the mouse and drop it in the watershed is enough to associate a rainfall with a watershed. To remove this association, right-click on the watershed and choose "Disassociate rainfall".
 
 # Runoff manager
 
