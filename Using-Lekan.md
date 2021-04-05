@@ -11,8 +11,6 @@ Lekan is a stand-alone application that helps for hydrological analysis. This to
 - [[Runoff manager|Using-Lekan#runoff-manager]]
 - [[Calculate runoff hydrographs|Using-Lekan#calculate-runoff-hydrographs]]
 
-
-
 # Working with GIS data
 
 Lekan is a stand-alone application that used QGIS as a map engine in the back-end. It allows the user to take advantage of QGIS's asset for displaying a map. The supported layers type are almost the type supported by QGIS. The main formats of vector layers, raster layers and mesh layers are supported for displaying.
@@ -118,7 +116,7 @@ The tools available to defined the theoretical profile are:
 - [[https://github.com/vcloarec/ReosProject/blob/master/images/drawProfile.svg|width=24px]] Draw the profile on the plot
 - [[https://github.com/vcloarec/ReosProject/blob/master/images/editProfile.svg|width=24px]] Edit the profile on the plot (move, insert, remove vertices)
 
-It is also possible to edit or add vertices in the tab on the right.
+It is also possible to edit or add vertices in the table on the right.
 
 # Concentration time
 
@@ -137,7 +135,7 @@ On the bottom, the user must choose how the concentration time is retained:
 - minimum checked value
 - maximum checked value
 - average value from the checked value
-- chosen formula, to select it, the user double-clicks on the formula in the tab, the chosen one will have a green background
+- chosen formula, to select it, the user double-clicks on the formula in the table, the chosen one will have a green background
 
 There are also convenient tools:
 
@@ -193,7 +191,7 @@ Gauged rainfall is rainfall with a constant time step with values from a rain ga
 
 The reference time, that is date/time when the rainfall starts, has to be entered. The user must also define the time step.
 
-Then the user can enter value one by one or copy/paste in the tab. 
+Then the user can enter value one by one or copy/paste in the table. 
 
 The value can be the incremental height per time step or the intensity for each time step. If the intensity is chosen, the time unit has to be also set.
 
@@ -271,9 +269,99 @@ Once the user has selected the current meteorological model, dragging a rainfall
 
 # Runoff manager
 
-need to be written
+Runoff manager is where the user can store runoff models. The runoff manager can be opened with the runoff manager button [[https://github.com/vcloarec/ReosProject/blob/master/images/runoff.svg|width=24px]] in the main toolbar.
+
+All the runoff manager data are saved on the disk under a specific file that is still the same with any project. This allows keeping runoff model from one project to others. When opening Lekan (new project or with an existing project), the runoff manager load always the same file and this file is the last saved one. It is also possible to open another file, and then this one will be loaded by default for the next start of Lekan. But it is recommended to work with the same file to avoid bad reference to runoff models if the user changes the file during editing a project.
+
+[[/images/runoffManager.png]]
+
+The runoff models supported are:
+
+- constant coefficient: the same constant factor will always be applied to the rainfall. This coefficient must be between 0 and 1
+- Green Ampt model, based on the Green-Ampt infiltration equation
+- Curve Number model
+
+A right-click on one of this group open a context menu where the user can add a new model or remove an existing one.
 
 # Calculate runoff hydrographs
 
-need to be written
+Runoff hydrographs calculations are handle in a specific window that is opened using the runoff hydrograph button [[https://github.com/vcloarec/ReosProject/blob/master/images/runoffHydrograph.svg|width=24px]] of the watershed tree.
 
+## Meteorological model
+
+To generate a runoff hydrograph, the user has to choose a meteorological model that has been defined (see [[Meteorological models|Using-Lekan#meteorological-models]]). This meteorological model is the way to associate rainfall with the watershed.
+
+[[/images/runoffHydrograph_1.png]]
+
+Some information about the corresponding rainfall is displayed under the meteorological model choice.
+
+## Watershed runoff models
+
+To associate a runoff model with the watershed, a right-click on the cell at the bottom of the runoff table ( [[https://github.com/vcloarec/ReosProject/blob/master/images/add.svg|width=24px]] and the first column) displays a context menu where the user can choose one of the runoff model available (see [[Runoff manager|Using-Lekan#runoff-manager]]). Choosing a runoff model here will add it to the table.
+
+To change the runoff model, a right-click on the first column of its row will display the context menu again to choose another one.
+
+[[/images/runoffHydrograph_2.png]]
+
+Each watershed can be associated with one or several runoff models, and for a specific watershed, the runoff is associated with a portion of the watershed area. The sum of each portion has to be 1.00. So, if there is only one runoff, the portion is always 1.00. With several runoff models, the watershed has to be shared between runoff models. If the portion of runoff is changed, the others' portions will be changed aromatically to have a sum of portion equal to 1.00. To help the user to set the portion for each runoff model, the user can lock a runoff model by checking the last column ( [[https://github.com/vcloarec/ReosProject/blob/master/images/runoffHydrograph.svg|width=24px]]).
+
+## Transfer function
+
+The last step before obtaining the runoff hydrograph is to choose a transfer function, which is the method that will transform the runoff in a hydrograph. 
+
+[[/images/runoffHydrograph_3.png]]
+
+The available transfer functions are :
+
+- linear reservoir
+- Generalized Rational Method Unit Hydrograph
+- SCS Unit Hydrograph
+
+### Linear Reservoir
+
+The Linear Reservoir Method is expressing the flow rate for the nth time step as below:
+
+[[https://github.com/vcloarec/ReosProject/blob/master/images/formulas/linearReservoirHydrograph.svg|height=50px]]
+
+Where: 
+
+- &Delta;t: the time step of the runoff
+- t<sub>l</sub>: the lag time
+- A: the watershed area
+- r: the runoff intensity or the effective rainfall intensity during the time step in mm per unit time
+- Q<sub>0</sub> = 0
+
+With Lekan, for the lag time, the user can choose to use the concentration time to calculate the lag time : a constant factor will be apply to obtain the lag time from the concentration time.
+
+### Generalized Rational Method
+
+The Generalized Rational Method is a Unit Hydrograph transfer function. This Unit Hydrograph is defined as below:
+
+[[https://github.com/vcloarec/ReosProject/blob/master/images/formulas/rationalUnitHydrograph.svg]]
+
+Where: 
+
+- Δt: the time step of the runoff
+- t<sub>c</sub>: the concentration time
+- A: the watershed area
+- r: the runoff intensity or the effective rainfall intensity during the time step in mm per unit time
+
+### SCS Unit hydrograph
+
+The SCS Unit Hydrograph defines a Unit Hydrograph with predefined hydrograph shapes depending on a peak factor. This peak factor links the peak flow rate and the peak time as below:
+
+[[https://github.com/vcloarec/ReosProject/blob/master/images/formulas/SCSUnitHydrograph.svg]]
+
+- Q<sub>p</sub>: the peak flow rate for an effective rainfall height or a runoff of 1 cm
+- T<sub>p</sub>: the time of the peak in hours
+- A: the watershed area in km2
+- P<sub>f</sub>: the peak factor between 100 and 600 with a typical value of 484. Peak factor with high value is for watershed with quick reaction (mountain), and lower values are for slower watersheds (plain).
+
+With Lekan, the time of the peak is calculated from the lag time. For the lag time, the user can enter it directly or use the concentration time with a constant time factor.
+
+## Exporting results
+
+Once the runoff height and the hydrograph are calculated, the user can export them:
+
+- Values from tables by copy/paste (right click on the tables), accessible with the tab "Tables"
+- Plot with the buttons [[https://github.com/vcloarec/ReosProject/blob/master/images/savePlot.svg|width=24px]] and [[https://github.com/vcloarec/ReosProject/blob/master/images/copyPlot.svg|width=24px]], the first for saving the plot as image on disk, the second to cop the plot as image in the clipboard

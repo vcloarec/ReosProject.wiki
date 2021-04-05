@@ -12,4 +12,8 @@ It is a free and open-source tool. Any help for this development is welcome (cod
 - [[Watershed tree|Using-Lekan#the-watershed-tree]]
 - [[Longitudinal profile|Using-Lekan#longitudinal-profile]]
 - [[Concentration time|Using-Lekan#concentration-time]]
+- [[Rainfall manager|Using-Lekan#rainfall-manager]]
+- [[Meteorological models|Using-Lekan#meteorological-models]]
+- [[Runoff manager|Using-Lekan#runoff-manager]]
+- [[Calculate runoff hydrographs|Using-Lekan#calculate-runoff-hydrographs]]
 
