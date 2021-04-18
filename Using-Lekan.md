@@ -221,13 +221,14 @@ In the end, the user has to choose a station where to import the rainfall (it is
 Lekan allows the possibility to designed specific rainfall with the following methods :
 
 - Chicago method
+- Alternating block method
 - Double triangle method (Desbordes)
 
-### Chicago designed rainfall
+### Chicago and alternating block designed rainfall
 
 [[/images/chicagoRainfall.png]]
 
-To designed this rainfall, the user has to set:
+To designed these rainfalls, the user has to set:
 
 - an Intensity Duration curve, the user can choose from the existing one by pushing the button [[https://github.com/vcloarec/ReosProject/blob/master/images/intensityDurationCurve.svg|width=24px]]
 - a time step
