@@ -1,5 +1,7 @@
 Lekan is a stand-alone application that helps for hydrological analysis. This tool can be download [[here|https://www.reos.site/en/reos-project/download/]] only for the Windows platform for now).
 
+This documentation has been written for the **version 2.0**. Some features of latest version could not be described.
+
 - [[Working with GIS data|Using-Lekan#working-with-gis-data]]
 - [[Parameters|Using-Lekan#parameters]]
 - [[Delineate watershed|Using-Lekan#delineate-watershed]]
