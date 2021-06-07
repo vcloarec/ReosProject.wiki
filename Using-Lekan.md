@@ -1,6 +1,6 @@
 Lekan is a stand-alone application that helps for hydrological analysis. This tool can be download [[here|https://www.reos.site/en/reos-project/download/]] only for the Windows platform for now).
 
-This documentation has been written for the **version 2.0**. Some features of latest version could not be described.
+This documentation has been written for the **version 2.1**. Some features of latest version could not be described.
 
 - [[Working with GIS data|Using-Lekan#working-with-gis-data]]
 - [[Parameters|Using-Lekan#parameters]]
@@ -44,11 +44,15 @@ Lekan allows delineating automatically watershed from a raster DEM.
 
 [[https://github.com/vcloarec/ReosProject/blob/master/delineate_r.gif]]
 
-First, it is necessary to register the raster layer as a DEM: right-click on the layer and choose "Register as Digital Elevation Model". Severals raster layer can be registered as a DEM, and an indicator is present to inform the user the layer is registered as a DEM ([[https://github.com/vcloarec/ReosProject/blob/master/images/dem.svg|width=24px]]).
+First, if there is no DEM registered, it is necessary to register the raster layer as a DEM: right-click on the layer and choose "Register as Digital Elevation Model". Severals raster layer can be registered as a DEM, and an indicator is present to inform the user the layer is registered as a DEM ([[https://github.com/vcloarec/ReosProject/blob/master/images/dem.svg|width=24px]]).
 
-Then open the "Watershed Delineating Tool" [[https://github.com/vcloarec/ReosProject/blob/master/images/delineateWatershed.svg|width=24px]].
+Then open the "Watershed Delineating Tool" [[https://github.com/vcloarec/ReosProject/blob/master/images/delineateWatershed.svg|width=24px]]. Note than the user can also load the raster DEM layer in the delineate tool window with the button on the right of the DEM selection combo box.
 
-Be sure to be in the "Automatic from DEM" mode and choose the DEM you want.
+[[/images/delineateWatershed.png|width=400px]]
+
+Be sure to be in the "Automatic from DEM" mode and choose the DEM wanted.
+
+The check box "Calculate average elevation" allow the user to enable/disable this calculation during delineating if he is not interested by this parameter. Indeed, this operation can slow down the delineating.
 
 Then click on the "Draw downstream line" button [[https://github.com/vcloarec/ReosProject/blob/master/images/downStreamSelection.png|width=24px]]. Here the aim is to draw the line that intersects the flow on the downstream extremity of the watershed. So, draw this line on the map. Right-click to finish the drawing.
 
