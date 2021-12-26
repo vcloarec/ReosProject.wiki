@@ -27,7 +27,7 @@ To add a station, the user has the following possibilities after a right-click o
 - Add Station from: a geolocalized station will be added after the user picks a point on the map canvas.
 - From Deflt-FEWS: after choosing a XML Delft-FEWS file, the user can load existing gauged data from the file in a new associated geolocalized station (see [[Delft-FEWS provider|Delft-FEWS provider]])
 
-[[/images/idCurve.png]]
+[[/images/addStation.png]]
 
 ## Intensity Duration Curve
 
