@@ -21,4 +21,9 @@ For example, with the image below, the parameter "Watershed name" is not derivab
 
 [[/images/parameters.png|height=96px]]
 
-# 
+# Exporting results
+
+Numeric results in Lekan can be exported either by values or plots:
+
+- Values from tables by copy/paste (right click on the tables)
+- Plot with the buttons [[https://github.com/vcloarec/ReosProject/blob/master/images/savePlot.svg|width=24px]] and [[https://github.com/vcloarec/ReosProject/blob/master/images/copyPlot.svg|width=24px]], the first for saving the plot as image on disk, the second to copy the plot as image in the clipboard
