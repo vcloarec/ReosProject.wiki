@@ -59,7 +59,11 @@ Then the user can enter value one by one or copy/paste in the table.
 
 The value can be the incremental height per time step or the intensity for each time step. If the intensity is chosen, the time unit has to be also set.
 
-### Import a gauged rainfall
+### Import a gauged rainfall  from a specific data provider
+
+Since Lekan 2.2, the user can import rainfall data from XML files created by Delft-FEWS software, see [[Delft-FEWS provider|Delft-FEWS provider]].
+
+### Import a gauged rainfall  from a text file
 
 It is also possible to import rainfall from a text file by pushing the corresponding button [[https://github.com/vcloarec/ReosProject/blob/master/images/importRainfall.svg|width=24px]].
 

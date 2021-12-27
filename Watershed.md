@@ -238,7 +238,7 @@ Since version 2.2, Lekan allow the user to associate gauged hydrographs to water
 To add a gauged hydrograph, the user has two options:
 
 - enter manually a new hydrograph after pressing the button [[https://github.com/vcloarec/ReosProject/blob/master/images/add.svg|width=24px]]
-- Import a gauges hydrograph from a external sources using one of the data provider available (button(s) on the top left).
+- Import a gauges hydrograph from a external sources using one of the data provider available (button(s) on the top left), see [[Delft-FEWS provider|Delft-FEWS provider]] and [[Hubeau provider|Hubeau-provider]].
 
 Editing a imported hydrograph is only possible if this hydrograph is imported as a copy or if the data provider of this hydrograph allow editing.
 
