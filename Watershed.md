@@ -42,7 +42,10 @@ Choose the mode "Manual delineating", then use the map tool "Draw watershed manu
 
 Draw the polygon of the watershed delineating and right-click when finished. As Lekan needs to know the watershed's outlet point, click where this outlet is to terminate the digitizing. Then validation of the watershed is possible in the delineating windows. This validation will send this new watershed to the watershed tree.
 
-It is also possible to edit an existing watershed with the map tool "Edit watershed manually" [[https://github.com/vcloarec/ReosProject/blob/master/images/editWatershed.svg|width=24px]]. This edition is also possible for automatically delineated watersheds.
+It is also possible to edit an existing watershed with the map tool "Edit watershed manually" [[https://github.com/vcloarec/ReosProject/blob/master/images/editWatershed.svg|width=24px]]. This edition is also possible for automatically delineated watersheds. The ediition allows:
+
+- insert, remove or move vertices of the delineating polygon of the watershed
+- move the outlet point of the watershed
 
 # The watershed tree
 
@@ -61,6 +64,8 @@ Just on the top of the tree, differents buttons allows the user to open specific
 - Meteorological models  [[https://github.com/vcloarec/ReosProject/blob/master/images/meteoModel.svg|width=24px]]
 - Runoff hydrograph calculation [[https://github.com/vcloarec/ReosProject/blob/master/images/runoffHydrograph.svg|width=24px]]
 - Gauged hydrographs  [[https://github.com/vcloarec/ReosProject/blob/master/images/gaugedHydrograph.svg|width=24px]]
+
+On the bottom of the tree, the main characteristics of the watershed are displayed and can be changed. There is also a button to add/remove the watershed to/from the [[hydraulic network|Hydraulic network]].
 
 # Longitudinal profile
 
@@ -231,7 +236,7 @@ The SCS Unit Hydrograph defines a Unit Hydrograph with predefined hydrograph sha
 
 With Lekan, the time of the peak is calculated from the lag time. For the lag time, the user can enter it directly or use the concentration time with a constant time factor.
 
-# Gauged Hydrograph
+# Gauged Hydrographs
 
 Since version 2.2, Lekan allow the user to associate gauged hydrographs to watersheds. Then, these hydrographs can either be displayed with calculated runoff hydrograph for comparison or used as input hydrograph in the hydraulic network.
 

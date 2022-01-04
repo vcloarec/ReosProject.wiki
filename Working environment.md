@@ -21,9 +21,40 @@ For example, with the image below, the parameter "Watershed name" is not derivab
 
 [[/images/parameters.png|height=96px]]
 
-# Exporting results
+# Calculation method description
+
+Lekan uses several calculation methods for different tasks: synthetic rainfall, concentration-time, runoff method, hydrograph transfer function, hydrograph transformation,...
+
+Some of those methods are described in this documentation, and some are directly expressed in Lekan environment. When this is the case, a button with this icon is present: [[https://github.com/vcloarec/ReosProject/blob/master/images/function.svg|width=24px]]. 
+
+Pressing this button leads to opening a window with a description of the method.
+
+[[/images/functionDescription.png|height=400px]]
+
+# Viewing and exporting results
+
+## Data plot
+
+Data and result, especially time series, can be visualized in Lekan through plot.
+
+### Exporting plot
 
 Numeric results in Lekan can be exported either by values or plots:
 
 - Values from tables by copy/paste (right click on the tables)
 - Plot with the buttons [[https://github.com/vcloarec/ReosProject/blob/master/images/savePlot.svg|width=24px]] and [[https://github.com/vcloarec/ReosProject/blob/master/images/copyPlot.svg|width=24px]], the first for saving the plot as image on disk, the second to copy the plot as image in the clipboard
+
+### Customize plot
+
+Depending on the context of the plot, it can be customized by:
+
+- activation, placement, and column count of the legend with the button [[https://github.com/vcloarec/ReosProject/blob/master/images/plotLegend.svg|width=24px]]. Clicking on the button activate/deactivate the legend. Clicking on the little arrow on the right open a little window to choose the placement and the column count of the legend:
+- [[/images/legendSettings.png|height=120px]]
+- linear/logarithmic scale for X-axis (for IDF curves)
+- for certain groups of curves, it is possible to activate/deactivate all the curves in a group or choose the curve to activate/deactivate by clicking on the associated button. Clicking on the little arrow on the right gives the curves individually to activate/deactivate. A right-click on the curve opens a color wheel that allows changing the curve's color. If the time series is displayed elsewhere, this will also change the color in this other place.
+- [[/images/plotColorSettings.png|height=250px]]
+
+## Tables
+
+Time series are also displayed in tables for viewing and/or editing. Exporting values is executed by copy/paste, as importing values if editing is possible.
+

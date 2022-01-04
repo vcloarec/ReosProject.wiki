@@ -15,7 +15,7 @@ Once the user chooses one of these options, an interface is opened to allow the 
 
 For flow, access to data is from the "Gauged hydrograph" window associated with a watershed. After a click on the Delft-FEWS button on the top-left of his windows, the user can navigate through a Delft-FEWS file and choose one of the flow data contained in the file.
 
-## Navigate through a Delft-FEWS 
+## Navigate through a Delft-FEWS window
 
 After opening a Delft-FEWS data provider window, the user must choose an XML file for rainfall or flow data.
 
