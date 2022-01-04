@@ -6,14 +6,10 @@ Lekan is a stand-alone application that helps for hydrological analysis. This to
 
 It is a free and open-source tool. Any help for this development is welcome (code, code review, documentation, translation, donation, ...).
 
-- [[Working with GIS data|Using-Lekan#working-with-gis-data]]
-- [[Parameters|Using-Lekan#parameters]]
-- [[Delineate watershed|Using-Lekan#delineate-watershed]]
-- [[Watershed tree|Using-Lekan#the-watershed-tree]]
-- [[Longitudinal profile|Using-Lekan#longitudinal-profile]]
-- [[Concentration time|Using-Lekan#concentration-time]]
-- [[Rainfall manager|Using-Lekan#rainfall-manager]]
-- [[Meteorological models|Using-Lekan#meteorological-models]]
-- [[Runoff manager|Using-Lekan#runoff-manager]]
-- [[Calculate runoff hydrographs|Using-Lekan#calculate-runoff-hydrographs]]
+- [[Working environment]]
+- [[Watershed]]
+- [[Rainfall manager]]
+- [[Hydraulic network]]
+- [[Delft-FEWS provider]]
+- [[Hubeau remote provider|Hubeau-provider]]
 
