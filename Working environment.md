@@ -49,12 +49,14 @@ Numeric results in Lekan can be exported either by values or plots:
 Depending on the context of the plot, it can be customized by:
 
 - activation, placement, and column count of the legend with the button [[https://github.com/vcloarec/ReosProject/blob/master/images/plotLegend.svg|width=24px]]. Clicking on the button activate/deactivate the legend. Clicking on the little arrow on the right open a little window to choose the placement and the column count of the legend:
-- [[/images/legendSettings.png|height=120px]]
+
+  ​			[[/images/legendSettings.png|height=120px]]
 - linear/logarithmic scale for X-axis (for IDF curves)
 - for certain groups of curves, it is possible to activate/deactivate all the curves in a group or choose the curve to activate/deactivate by clicking on the associated button. Clicking on the little arrow on the right gives the curves individually to activate/deactivate. A right-click on the curve opens a color wheel that allows changing the curve's color. If the time series is displayed elsewhere, this will also change the color in this other place.
-- [[/images/plotColorSettings.png|height=250px]]
+
+  ​			[[/images/plotColorSettings.png|height=250px]]
 
 ## Tables
 
-Time series are also displayed in tables for viewing and/or editing. Exporting values is executed by copy/paste, as importing values if editing is possible.
+Time series are also displayed in tables for viewing and/or editing. Exporting values is executed by copy/paste, also importing values if editing is possible.
 
