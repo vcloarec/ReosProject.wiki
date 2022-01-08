@@ -11,7 +11,7 @@ When saving the Lekan project, GIS layers loaded and styled will persist.
 
 # Parameters
 
-In many parts of Lekan, the user can set parameters that will be used for calculation. Some of these parameters are derivable from other entities. In other words, they can depend on other entity. For example, the watershed area depends on [[delineating|Using-Lekan#delineate-watershed]], the slope of flow path depends on [[longitudinal profile|Using-Lekan#longitudinal-profile]], or the concentration time that could depends on several parameters.
+In many parts of Lekan, the user can set parameters that will be used for calculation. Some of these parameters are derivable from other entities. In other words, they can depend on other entity. For example, the watershed area depends on [[delineating|Watershed#delineate-watershed]], the slope of flow path depends on [[longitudinal profile|Watershed#longitudinal-profile]], or the concentration time that could depends on several parameters.
 
 All these derivable parameters are connected with the entity on which they depend, so they are automatically updated. But the user can also override this parameter with other value. That allows liberty for the calculation. 
 
