@@ -166,7 +166,7 @@ Runoff hydrographs calculations are handle in a specific window that is opened u
 
 ## Meteorological model
 
-To generate a runoff hydrograph, the user has to choose a meteorological model that has been defined (see [[Meteorological models|Using-Lekan#meteorological-models]]). This meteorological model is the way to associate rainfall with the watershed.
+To generate a runoff hydrograph, the user has to choose a meteorological model that has been defined (see [[Meteorological models|Watershed#meteorological-models]]). This meteorological model is the way to associate rainfall with the watershed.
 
 [[/images/runoffHydrograph_1.png]]
 
@@ -174,7 +174,7 @@ Some information about the corresponding rainfall is displayed under the meteoro
 
 ## Watershed runoff models
 
-To associate a runoff model with the watershed, a right-click on the cell at the bottom of the runoff table ( [[https://github.com/vcloarec/ReosProject/blob/master/images/add.svg|width=24px]] and the first column) displays a context menu where the user can choose one of the runoff model available (see [[Runoff manager|Using-Lekan#runoff-manager]]). Choosing a runoff model here will add it to the table.
+To associate a runoff model with the watershed, a right-click on the cell at the bottom of the runoff table ( [[https://github.com/vcloarec/ReosProject/blob/master/images/add.svg|width=24px]] and the first column) displays a context menu where the user can choose one of the runoff model available (see [[Runoff manager|Watershed#runoff-manager]]). Choosing a runoff model here will add it to the table.
 
 To change the runoff model, a right-click on the first column of its row will display the context menu again to choose another one.
 
