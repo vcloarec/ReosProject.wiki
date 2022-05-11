@@ -7,6 +7,8 @@ Lekan supports the following nodes for simulation:
 
 The links supported are routing links, which are elements that transform input hydrograph to output hydrograph for simulating flow propagation.
 
+It is also possible to integrate to the network a complete 2D flow model that will take as input and output the connected links.
+
 ## Build network and select elements
 
 [[/images/hydraulicNetwork.gif|width=500px]]
@@ -23,7 +25,7 @@ Once junction nodes are created, the user can move them with the "Move Hydrograp
 
 Selecting elements (node or link) on the map after activating the "Select hydraulic Element" map tool [[https://github.com/vcloarec/ReosProject/blob/master/images/selectHydraulicElement.svg|width=24px]], allow the user to display and edit the name of the element.
 
-Once an element is selected, the user can also open the properties widget of this element by clicking on the "Hydraulic Element Properties" button [[https://github.com/vcloarec/ReosProject/blob/master/images/hydraulicProperties.svg|width=24px]]
+Once an element is selected, the user can also open the properties windows of this element by clicking on the "Hydraulic Element Properties" button [[https://github.com/vcloarec/ReosProject/blob/master/images/hydraulicProperties.svg|width=24px]]
 
 ## Nodes properties
 
@@ -70,6 +72,14 @@ Link represents a hydraulic element that transfers flow from a node to another. 
 - No transformation: no transformation.
 
 [[/images/lagRouting.png|width=500px]]
+
+
+
+## Hydraulic 2D structure properties
+
+Hydraulic 2D structure is a complete 2D flow model. This model is connected to the network by links that provide flow input. The output of the model can also be connected to the network to continue the propagation of the flow downstream in any other element.
+
+More details of this more complex element type are presented is a specific part of this documentation: [[Hydraulic 2D structure]]
 
 ## Results
 
