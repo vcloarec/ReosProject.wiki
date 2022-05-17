@@ -1,4 +1,4 @@
-Available since version 2.3
+Available since experimental [[version 2.2.90|https://github.com/vcloarec/ReosProject/releases/download/2.2.90/Lekan-2.2.90-install-win64.exe ]]
 
 Hydraulic 2D structure are a hydraulic network type that represent a complete flow 2D model. As a part of a hydaulic network, its biundary conditions can be connected to other part of the network by hydraulic network link.
 
