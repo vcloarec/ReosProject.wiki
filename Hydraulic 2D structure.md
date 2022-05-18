@@ -16,3 +16,23 @@ The entry to Hydraulic 2D Structure is through the properties window of this ele
 
 [[/images/hydraulicStructureProperties.png|width=650px]]
 
+The tool buttons on top right of the window under the name parameter allow the user to (from left to right):
+
+- Enter in the window to edit the structure
+- Launch simulation, export simulation, or change settings of the simulation engine
+- Change settings of scalar rendering on the map: selection of the variable, color ramp settings and mesh frame settings
+- Change settings of vector field rendering: selection of the variable and vector displaying settings
+- Open the 3D view.
+
+## Settings for TELEMAC engine
+
+[[/images/engineToolButton.gif|width=290px]]
+
+To run TELEMAC simulation from Lekan, it is necessary to setup information in the following window:
+
+If the TELEMAC configuration does not support parallelization, the CPU Usage count has to be set to 1.
+
+
+
+
+
