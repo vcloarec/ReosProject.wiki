@@ -37,7 +37,7 @@ Once entered in editing, several pages allow the user to edit the flow model. Th
 
 ### Structure page
 
-[[/images/structureEdit_structurePage.png|width=650px]]
+[[/images/structureEdit_structurePage.png|width=550px]]
 
 Use of buttons on the top of the page:
 
@@ -56,6 +56,20 @@ Use of buttons on the top of the page:
 On this page, the user can also choose the algorithm to generate the mesh.
 
 At the bottom, below the boundary condition box, buttons allow the user to delete or rename a boundary condition, or to zoom in on it (all after selecting it in the list).
+
+### Mesh Resolution page
+
+[[/images/structureEdit_meshResolutionPage.png|width=550px]]
+
+On this page, the user can draw polygon that are associated with an element size value. User can add/remove size class, and then after selecting a class draw a polygon of this class. When generating a mesh, the algorithm will use the size value of polygon classes to adapt the mesh element sizes.
+
+The button [[https://github.com/vcloarec/ReosProject/blob/master/images/esitStructurePolygon.svg|width=24px]] on the top of the page is used to active the tool to draw polygons on map.
+
+A right click on a closed polygon defined by structures lines allow the user to directly use this polygon to draw a new mesh resolution polygon with the selected class.
+
+To remove a polygon or a part of it, just select the "Default" class and draw a polygon including all the polygon to removed it or a part of it.
+
+[[/images/meshResolution.gif|width=800px]]
 
 ## Settings for TELEMAC engine
 
