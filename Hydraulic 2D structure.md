@@ -18,11 +18,22 @@ The entry to Hydraulic 2D Structure is through the properties window of this ele
 
 The tool buttons on top right of the window under the name parameter allow the user to (from left to right):
 
-- Enter in the window to edit the structure
+- Enter in the window to edit the flow model
 - Launch simulation, export simulation, or change settings of the simulation engine
 - Change settings of scalar rendering on the map: selection of the variable, color ramp settings and mesh frame settings
 - Change settings of vector field rendering: selection of the variable and vector displaying settings
 - Open the 3D view.
+
+## Editing the flow model
+
+Once entered in editing, several pages allow the user to edit the flow model. The different pages can be chosen from the list on the left on the window. These pages are:
+
+-  [[https://github.com/vcloarec/ReosProject/blob/master/images/menuStructure.svg|width=24px]] Structure: editing of the structure lines, holes, boundary condition, and mesh generation algorithm
+-  [[https://github.com/vcloarec/ReosProject/blob/master/images/menuMeshResolution.svg|width=24px]] Mesh Resolution: drawing of polygon associated with mesh element sizes, allowing the user to vary the resolution of the mesh
+-  [[https://github.com/vcloarec/ReosProject/blob/master/images/dem.svg|width=24px]] Topography: handling Digital Elevation Models to drap topographies on the mesh
+-  [[https://github.com/vcloarec/ReosProject/blob/master/images/editMeshFrame.svg|width=24px]] Edit elements / Mesh quality: mesh elements editiging and mesh quality checking
+-  [[https://github.com/vcloarec/ReosProject/blob/master/images/roughness.svg|width=24px]] Roughness: drawing of polygon associated with roughness value, allowing the user to vary the roughness of the model
+-  [[https://github.com/vcloarec/ReosProject/blob/master/images/setttings.svg|width=24px]] Simulation Configuration: choosing ans setting the simulation engine
 
 ## Settings for TELEMAC engine
 
