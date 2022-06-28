@@ -63,7 +63,7 @@ At the bottom, below the boundary condition box, buttons allow the user to delet
 
 On this page, the user can draw polygon that are associated with an element size value. User can add/remove size class, and then after selecting a class draw a polygon of this class. When generating a mesh, the algorithm will use the size value of polygon classes to adapt the mesh element sizes.
 
-The button [[https://github.com/vcloarec/ReosProject/blob/master/images/esitStructurePolygon.svg|width=24px]] on the top of the page is used to active the tool to draw polygons on map.
+The button [[https://github.com/vcloarec/ReosProject/blob/master/images/editStructurePolygon.svg|width=24px]] on the top of the page is used to active the tool to draw polygons on map.
 
 A right click on a closed polygon defined by structures lines allow the user to directly use this polygon to draw a new mesh resolution polygon with the selected class.
 
