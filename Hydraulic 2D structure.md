@@ -1,6 +1,6 @@
 Available since experimental [[version 2.2.90|https://github.com/vcloarec/ReosProject/releases/download/2.2.90/Lekan-2.2.90-install-win64.exe ]]
 
-Hydraulic 2D structure are a hydraulic network type that represent a complete flow 2D model. As a part of a hydaulic network, its biundary conditions can be connected to other part of the network by hydraulic network link.
+Hydraulic 2D structure are a hydraulic network type that represent a complete flow 2D model. As a part of a hydaulic network, its bundary conditions can be connected to other part of the network by hydraulic network link.
 
 ## Create new Hydraulic 2D Structure
 
@@ -8,7 +8,7 @@ To create a new Hydraulic 2D Structure, the user has to select the map tool "Str
 
 [[/images/hydraulic2DStructureMapTool.png|width=2=300px]]
 
-With this tool, the user has to delineate the domain of the model by digitizing on the map. Note that a right click on an existing vector layer polygon feature allow the user to defined the domain by the polygon.
+With this tool, the user has to delineate the domain of the model by digitizing on the map. Note that a right click on an existing vector layer polygon feature allow the user to defined the domain by this polygon.
 
 ## Hydraulic 2D Structure properties
 
@@ -34,6 +34,28 @@ Once entered in editing, several pages allow the user to edit the flow model. Th
 -  [[https://github.com/vcloarec/ReosProject/blob/master/images/editMeshFrame.svg|width=24px]] **Edit elements / Mesh quality**: mesh elements editing and mesh quality checking.
 -  [[https://github.com/vcloarec/ReosProject/blob/master/images/roughness.svg|width=24px]] **Roughness**: drawing of polygon associated with roughness value, allowing the user to vary the roughness of the flow model.
 -  [[https://github.com/vcloarec/ReosProject/blob/master/images/settings.svg|width=24px]] **Simulation Configuration**: choosing the simulation engine and simulation settings.
+
+### Structure page
+
+[[/images/structureEdit_structurePage.png|width=650px]]
+
+Use of buttons on the top of the page:
+
+[[https://github.com/vcloarec/ReosProject/blob/master/images/editStructureLines.svg|width=24px]] Activate the tool to edit structure on the map
+
+[[https://github.com/vcloarec/ReosProject/blob/master/images/addStructureLines.svg|width=24px]] Switch the map tool to add new lines, note that a right click on an existing vector layer polygon/line feature allow the user to add a structure line corresponding to this polygon/line.
+
+[[https://github.com/vcloarec/ReosProject/blob/master/images/addHole.svg|width=24px]] Switch the map tool to add new holes. A hole can be added only on a closed polygon formed by structure lines and that do not share side with the domain polygon. Such existing polygons are highlighted when the mouse cursor hovers it.
+
+[[https://github.com/vcloarec/ReosProject/blob/master/images/moveVertesStructure.svg|width=24px]] Switch the map tool to move vertices or holes.
+
+[[https://github.com/vcloarec/ReosProject/blob/master/images/addBoundaryCondition.svg|width=24px]] Switch the map tool to add boundary condition. A boundary condition is defined by selecting two vertices of the domain.
+
+[[https://github.com/vcloarec/ReosProject/blob/master/images/generateMesh.svg|width=24px]] Generate the mesh.
+
+On this page, the user can also choose the algorithm to generate the mesh.
+
+At the bottom, below the boundary condition box, buttons allow the user to delete or rename a boundary condition, or to zoom in on it (all after selecting it in the list).
 
 ## Settings for TELEMAC engine
 
