@@ -28,12 +28,12 @@ The tool buttons on top right of the window under the name parameter allow the u
 
 Once entered in editing, several pages allow the user to edit the flow model. The different pages can be chosen from the list on the left on the window. These pages are:
 
--  [[https://github.com/vcloarec/ReosProject/blob/master/images/menuStructure.svg|width=24px]] Structure: editing of the structure lines, holes, boundary condition, and mesh generation algorithm
--  [[https://github.com/vcloarec/ReosProject/blob/master/images/menuMeshResolution.svg|width=24px]] Mesh Resolution: drawing of polygon associated with mesh element sizes, allowing the user to vary the resolution of the mesh
--  [[https://github.com/vcloarec/ReosProject/blob/master/images/dem.svg|width=24px]] Topography: handling Digital Elevation Models to drap topographies on the mesh
--  [[https://github.com/vcloarec/ReosProject/blob/master/images/editMeshFrame.svg|width=24px]] Edit elements / Mesh quality: mesh elements editiging and mesh quality checking
--  [[https://github.com/vcloarec/ReosProject/blob/master/images/roughness.svg|width=24px]] Roughness: drawing of polygon associated with roughness value, allowing the user to vary the roughness of the model
--  [[https://github.com/vcloarec/ReosProject/blob/master/images/setttings.svg|width=24px]] Simulation Configuration: choosing ans setting the simulation engine
+-  [[https://github.com/vcloarec/ReosProject/blob/master/images/menuStructure.svg|width=24px]] **Structure**: editing of the structure lines, holes, boundary conditions, and mesh generation algorithm choice.
+-  [[https://github.com/vcloarec/ReosProject/blob/master/images/menuMeshReslution.svg|width=24px]] **Mesh Resolution**: drawing of polygon associated with mesh element sizes, allowing the user to vary the resolution of the mesh.
+-  [[https://github.com/vcloarec/ReosProject/blob/master/images/dem.svg|width=24px]] **Topography**: handling Digital Elevation Models to drap topographies on the mesh.
+-  [[https://github.com/vcloarec/ReosProject/blob/master/images/editMeshFrame.svg|width=24px]] **Edit elements / Mesh quality**: mesh elements editing and mesh quality checking.
+-  [[https://github.com/vcloarec/ReosProject/blob/master/images/roughness.svg|width=24px]] **Roughness**: drawing of polygon associated with roughness value, allowing the user to vary the roughness of the flow model.
+-  [[https://github.com/vcloarec/ReosProject/blob/master/images/settings.svg|width=24px]] **Simulation Configuration**: choosing the simulation engine and simulation settings.
 
 ## Settings for TELEMAC engine
 
