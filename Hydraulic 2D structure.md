@@ -71,6 +71,18 @@ To remove a polygon or a part of it, just select the "Default" class and draw a 
 
 [[/images/meshResolution.gif|width=800px]]
 
+### Topography page
+
+[[/images/structureEdit_topography.gif|width=550px]]
+
+Elevation values of mesh vertices are deduced from DEM layer(s).
+
+All DEM layers registered in the project are present in "Available DEM", and user can choose which ones to  apply on the mesh. When there are more than one layer chosen, the order can be changed by selecting one layer and dragging it to the desired location.
+
+Clicking the "Apply" button leads to drap all the layers on the mesh following this way: for each vertex, if the first DEM layer has a valid value a the position of the vertex, this value is set to the vertex. If not, the second DEL layer is considered, if there is no valid value on the second DEM at the position of the vertex, the third DEM layer is considered, and so on.
+
+Note that the rendering style of elevation of the mesh can be changed after clicking the button "Terrain Styling" on the top of the page.
+
 ## Settings for TELEMAC engine
 
 [[/images/engineToolButton.gif|width=290px]]
