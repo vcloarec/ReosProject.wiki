@@ -81,6 +81,38 @@ Clicking the "Apply" button leads to drap all the layers on the mesh following t
 
 Note that the rendering style of elevation of the mesh can be changed after clicking the button "Terrain Styling" on the top of the page.
 
+### Edit elements / Mesh quality
+
+[[/images/structureEdit_editElementPage.png|width=550px]]
+
+#### Editing mesh elements
+
+On this page, it is possible to elements of the mesh, that is:
+
+- move/delete vertices
+- flip faces
+- change Z value of vertices
+
+On the top of this page, the button [[https://github.com/vcloarec/ReosProject/blob/master/images/editMeshFrameTool.svg]] is used to start the edit map tool for mesh element.
+
+To flip two faces, the user can click on the circle that appear on the edge when the mouse cursor hover it.
+
+[[/images/flip_face.gif|width=350px]]
+
+For selecting vertices, user can:
+
+- select vertex by left clicking on it
+- select vertices by dragging a rectangle
+- select all vertices of a face by clicking the square on the middle of a face
+- select  the two vertices of an edge by clicking the quare on the middle of an edge
+- select vertices by drawing a polygon after a switch with the button [[https://github.com/vcloarec/ReosProject/blob/master/images/selectMeshElement.svg]] on the top of the page
+
+For selecting by rectangle or by polygon, default behavior select all the vertices's of intersected faces. To select only the contained vertices, user has to press Alt key during selection.
+
+Once selected, vertices can be moved by clicking on a selected vertex, or on the square of faces/edges. This first click defined the starting point of the move as the position of the vertex, or the middle of face/edge. The ending point is defined by a second click.
+
+Selected vertices can be removed or have their Z value changed by right click or using the buttons on the top of the page.
+
 ## Settings for TELEMAC engine
 
 [[/images/engineToolButton.gif|width=290px]]
