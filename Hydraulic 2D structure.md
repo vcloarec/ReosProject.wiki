@@ -93,7 +93,7 @@ On this page, it is possible to elements of the mesh, that is:
 - flip faces
 - change Z value of vertices
 
-On the top of this page, the button [[https://github.com/vcloarec/ReosProject/blob/master/images/editMeshFrameTool.svg]] is used to start the edit map tool for mesh element.
+On the top of this page, the button [[https://github.com/vcloarec/ReosProject/blob/master/images/editMeshFrameTool.svg|width=24px]] is used to start the edit map tool for mesh element.
 
 To flip two faces, the user can click on the circle that appear on the edge when the mouse cursor hover it.
 
@@ -105,7 +105,7 @@ For selecting vertices, user can:
 - select vertices by dragging a rectangle
 - select all vertices of a face by clicking the square on the middle of a face
 - select  the two vertices of an edge by clicking the quare on the middle of an edge
-- select vertices by drawing a polygon after a switch with the button [[https://github.com/vcloarec/ReosProject/blob/master/images/selectMeshElement.svg]] on the top of the page
+- select vertices by drawing a polygon after a switch with the button [[https://github.com/vcloarec/ReosProject/blob/master/images/selectMeshElement.svg|width=24px]] on the top of the page
 
 For selecting by rectangle or by polygon, default behavior select all the vertices's of intersected faces. To select only the contained vertices, user has to press Alt key during selection.
 
