@@ -111,6 +111,8 @@ For selecting by rectangle or by polygon, default behavior select all the vertic
 
 Once selected, vertices can be moved by clicking on a selected vertex, or on the square of faces/edges. This first click defined the starting point of the move as the position of the vertex, or the middle of face/edge. The ending point is defined by a second click.
 
+[[/images/moveElements.gif|width=350px]]
+
 Selected vertices can be removed or have their Z value changed by right click or using the buttons on the top of the page.
 
 #### Check mesh quality
