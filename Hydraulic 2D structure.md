@@ -113,6 +113,10 @@ Once selected, vertices can be moved by clicking on a selected vertex, or on the
 
 Selected vertices can be removed or have their Z value changed by right click or using the buttons on the top of the page.
 
+#### Check mesh quality
+
+When the user is on this page, the quality checking is activated. Each mesh element that does not respect one criteria defined on this page leads to highlight this element on the map. Each criteria is associated with a color that can be changed by the user. Pressing buttons [[https://github.com/vcloarec/ReosProject/blob/master/images/mapOnMeshElement.svg|width=24px]] located on the right of criteria leads to zoom on to the extent on all the elements that do not respect the criteria.
+
 ## Settings for TELEMAC engine
 
 [[/images/engineToolButton.gif|width=290px]]
