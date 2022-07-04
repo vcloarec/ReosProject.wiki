@@ -61,11 +61,11 @@ At the bottom, below the boundary condition box, buttons allow the user to delet
 
 [[/images/meshResolution.gif|width=800px]]
 
-On this page, the user can draw polygon that are associated with an element size value. User can add/remove size class, and then after selecting a class draw a polygon of this class. When generating a mesh, the algorithm will use the size value of polygon classes to adapt the mesh element sizes.
+On this page, the user can draw polygons that are associated with element size values. User can add/remove size classes, and then after selecting a class, draw a polygon of this class. When generating a mesh, the algorithm will use the size value of polygon classes to adapt the mesh element sizes.
 
 The button [[https://github.com/vcloarec/ReosProject/blob/master/images/editStructurePolygon.svg|width=24px]] on the top of the page is used to active the tool to draw polygons on map.
 
-A right click on a closed polygon defined by structures lines allow the user to directly use this polygon to draw a new mesh resolution polygon with the selected class.
+A right click on a closed polygon defined by structures lines or by vector layer feature allows the user to directly use this polygon to draw a new mesh resolution polygon with the selected class.
 
 To remove a polygon or a part of it, just select the "Default" class and draw a polygon including all the polygon to removed it or a part of it.
 
@@ -118,6 +118,18 @@ Selected vertices can be removed or have their Z value changed by right click or
 #### Check mesh quality
 
 When the user is on this page, the quality checking is activated. Each mesh element that does not respect one criteria defined on this page leads to highlight this element on the map. Each criteria is associated with a color that can be changed by the user. Pressing buttons [[https://github.com/vcloarec/ReosProject/blob/master/images/mapOnMeshElement.svg|width=24px]] located on the right of criteria leads to zoom on to the extent on all the elements that do not respect the criteria.
+
+### Roughness
+
+[[/images/roughness.gif|width=800px]]
+
+On this page, the user can draw polygons that are associated with a roughness values (Manning's coefficient). User can add/remove size classes, and then after selecting a class, draw a polygon of this class.
+
+The button [[https://github.com/vcloarec/ReosProject/blob/master/images/editStructurePolygon.svg|width=24px]] on the top of the page is used to active the tool to draw polygons on map.
+
+A right click on a closed polygon defined by structures lines or by vector layer feature allows the user to directly use this polygon to draw a new roughness polygon with the selected class.
+
+To remove a polygon or a part of it, just select the "Default" class and draw a polygon including all the polygon to removed it or a part of it.
 
 ## Settings for TELEMAC engine
 
