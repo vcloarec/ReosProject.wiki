@@ -165,7 +165,7 @@ To run TELEMAC simulation from Lekan, it is necessary to setup information in th
 
 If the TELEMAC configuration does not support parallelization, the CPU Usage count has to be set to 1.
 
-
+[[/images/telemacEngineSettings.png|width=500px]]
 
 
 
