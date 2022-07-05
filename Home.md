@@ -8,7 +8,7 @@ It is a free and open-source tool. Any help for this development is welcome (cod
 - [[Watershed]]
 - [[Rainfall manager]]
 - [[Hydraulic network]]
-- [[Hydraulic 2D structure|Hydraulic-2D-structure]]
+- [[Hydraulic 2D structure (flow model) |Hydraulic-2D-structure]]
 - [[Delft-FEWS provider]]
 - [[Hubeau remote provider|Hubeau-provider]]
 
