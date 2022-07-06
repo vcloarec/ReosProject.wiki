@@ -9,7 +9,7 @@ It is a free and open-source tool. Any help for this development is welcome (cod
 - [[Rainfall manager]]
 - [[Hydraulic network]]
 - [[Hydraulic 2D structure (flow model) |Hydraulic-2D-structure]]
-  - [[Editing 2D flow model|Hydraulic-2D-structure-Editing]]
+  - [[Editing 2D flow model|Hydraulic-2D-Editing-flow-model]]
 - [[Delft-FEWS provider]]
 - [[Hubeau remote provider|Hubeau-provider]]
 
