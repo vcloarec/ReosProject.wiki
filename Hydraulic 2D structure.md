@@ -1,6 +1,6 @@
 Available since experimental [[version 2.2.90|https://github.com/vcloarec/ReosProject/releases/download/2.2.90/Lekan-2.2.90-install-win64.exe ]]
 
-Hydraulic 2D structure are a hydraulic network type that represent a complete flow 2D model. As a part of a hydaulic network, its bundary conditions can be connected to other part of the network by hydraulic network link.
+Hydraulic 2D structure are a hydraulic network element that represent a complete flow 2D model. As a part of a hydaulic network, its boundary conditions can be connected to other part of the network by hydraulic network link.
 
 ## Create new Hydraulic 2D Structure
 
@@ -18,13 +18,13 @@ The entry to Hydraulic 2D Structure is through the properties window of this ele
 
 The tool buttons on top right of the window under the name parameter allow the user to (from left to right):
 
-- Enter in the window to edit the flow model
+- Enter in the window to edit the flow model,
 - Launch simulation, export simulation, or change settings of the simulation engine
 - Change settings of scalar rendering on the map: selection of the variable, color ramp settings and mesh frame settings
 - Change settings of vector field rendering: selection of the variable and vector displaying settings
 - Open the 3D view.
 
-## Editing the flow model
+## Editing 2D flow model
 
 Once entered in editing, several pages allow the user to edit the flow model. The different pages can be chosen from the list on the left on the window. These pages are:
 
