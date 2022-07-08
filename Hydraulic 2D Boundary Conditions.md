@@ -1,6 +1,6 @@
 ## Boundary condition type
 
-User can defined boundary conditions (see [[here|Hydraulic-2D-Editing-flow-model#Structure-page]]). All defined boundary condition can be link to another node of the hydraulic network (outlet of watershed, junction, even boundary condition of other 2D structure) by a hydraulic link (see [[here|Hydraulic-network]] for details about hydraulic network). Note that is not mandatory to link a boundary condition in the hydraulic network, as a boundary condition can be self defined.
+User can add boundary conditions in the Editing flow 2D windows (see [[here|Hydraulic-2D-Editing-flow-model#Structure-page]], "Structure" page). All defined boundary condition can be link to another node of the hydraulic network (outlet of watershed, junction, even boundary condition of other 2D structure) by a hydraulic link (see [[here|Hydraulic-network]] for details about hydraulic network). Note that is not mandatory to link a boundary condition in the hydraulic network, as a boundary condition can be self defined.
 
 To edit a boundary condition, the user has to select it and open the "Properties Window" as for other element of the network.
 
