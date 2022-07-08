@@ -240,6 +240,8 @@ With Lekan, the time of the peak is calculated from the lag time. For the lag ti
 
 Since version 2.2, Lekan allow the user to associate gauged hydrographs to watersheds. Then, these hydrographs can either be displayed with calculated runoff hydrograph for comparison or used as input hydrograph in the hydraulic network.
 
+[[/images/gaugedHydrographsManager.png]]
+
 To add a gauged hydrograph, the user has two options:
 
 - enter manually a new hydrograph after pressing the button [[https://github.com/vcloarec/ReosProject/blob/master/images/add.svg|width=24px]]

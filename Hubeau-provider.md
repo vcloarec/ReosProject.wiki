@@ -14,3 +14,4 @@ Then to import the data, the user can choose to:
 
 - Add simply the data: an internal link to the file will be created, and data will be loaded when the user opens Lekan or the project. The data can't be modified in Lekan. As hubeau provide real time data with a limited history, the data will change with time.
 - Add a copy of the data:  the time series will be copied as a new time series in Lekan. The data can be modified, but there is no link anymore with the origin file.
+

@@ -1,6 +1,6 @@
 # Editing 2D flow model
 
-Once entered in editing, several pages allow the user to edit the flow model. The different pages can be chosen from the list on the left on the window. These pages are:
+Once entered in editing window, several pages allow the user to edit the flow model. The different pages can be chosen from the list on the left of the window. These pages are:
 
 -  [[https://github.com/vcloarec/ReosProject/blob/master/images/menuStructure.svg|width=24px]] **Structure**: editing of the structure lines, holes, boundary conditions, and mesh generation algorithm choice.
 -  [[https://github.com/vcloarec/ReosProject/blob/master/images/menuMeshReslution.svg|width=24px]] **Mesh Resolution**: drawing of polygon associated with mesh element sizes, allowing the user to vary the resolution of the mesh.
@@ -9,7 +9,7 @@ Once entered in editing, several pages allow the user to edit the flow model. Th
 -  [[https://github.com/vcloarec/ReosProject/blob/master/images/roughness.svg|width=24px]] **Roughness**: drawing of polygon associated with roughness value, allowing the user to vary the roughness of the flow model.
 -  [[https://github.com/vcloarec/ReosProject/blob/master/images/settings.svg|width=24px]] **Simulation Configuration**: choosing the simulation engine and simulation settings.
 
-# Structure page
+## Structure page
 
 [[/images/structureEdit_structurePage.png|width=550px]]
 
@@ -31,7 +31,7 @@ On this page, the user can also choose the algorithm to generate the mesh.
 
 At the bottom, below the boundary condition box, buttons allow the user to delete or rename a boundary condition, or to zoom in on it (all after selecting it in the list).
 
-# Mesh Resolution page
+## Mesh Resolution page
 
 [[/images/meshResolution.gif|width=800px]]
 
@@ -43,7 +43,7 @@ A right click on a closed polygon defined by structures lines or by vector layer
 
 To remove a polygon or a part of it, just select the "Default" class and draw a polygon including all the polygon to removed it or a part of it.
 
-# Topography page
+## Topography page
 
 [[/images/structureEdit_topography.gif|width=550px]]
 
@@ -55,11 +55,11 @@ Clicking the "Apply" button leads to drap all the layers on the mesh following t
 
 Note that the rendering style of elevation of the mesh can be changed after clicking the button "Terrain Styling" on the top of the page.
 
-# Edit elements / Mesh quality
+## Edit elements / Mesh quality
 
 [[/images/structureEdit_editElementPage.png|width=550px]]
 
-## Editing mesh elements
+### Editing mesh elements
 
 On this page, it is possible to elements of the mesh, that is:
 
@@ -89,11 +89,11 @@ Once selected, vertices can be moved by clicking on a selected vertex, or on the
 
 Selected vertices can be removed or have their Z value changed by right click or using the buttons on the top of the page.
 
-## Check mesh quality
+### Check mesh quality
 
 When the user is on this page, the quality checking is activated. Each mesh element that does not respect one criteria defined on this page leads to highlight this element on the map. Each criteria is associated with a color that can be changed by the user. Pressing buttons [[https://github.com/vcloarec/ReosProject/blob/master/images/mapOnMeshElement.svg|width=24px]] located on the right of criteria leads to zoom on to the extent on all the elements that do not respect the criteria.
 
-# Roughness
+## Roughness
 
 [[/images/roughness.gif|width=800px]]
 
@@ -105,19 +105,19 @@ A right click on a closed polygon defined by structures lines or by vector layer
 
 To remove a polygon or a part of it, just select the "Default" class and draw a polygon including all the polygon to removed it or a part of it.
 
-# Simulation configuration
+## Simulation configuration
 
 On this page, the user can handle different simulation configurations. The first step is to add an new configuration with the button [[https://github.com/vcloarec/ReosProject/blob/master/images/add.svg|width=24px]]. The parameters of a simulation configuration depend on the solver. 
 
 For the TELEMAC 2D solver, parameters are described below.
 
-## Time parameters
+### Time parameters
 
 - Time step: time step use by the solver
 - Output period of 2D results: number of time step between two 2D result dataset that will be recorded.
 - Output period for hydrograph: number of time step between two hydrograph values that will be recorded
 
-## Initial conditions
+### Initial conditions
 
 The user can choose following initial conditions types:
 
@@ -127,6 +127,6 @@ The user can choose following initial conditions types:
 
 [[/images/interpolationLine.svg|width=800px]]
 
-## Numerical options
+### Numerical options
 
 - equation scheme use by the solver : Finite Element or Finite Volume

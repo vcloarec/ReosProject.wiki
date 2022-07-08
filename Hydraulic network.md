@@ -35,7 +35,7 @@ Once an element is selected, the user can also open the properties windows of th
 
 The node parameters can be set in the "Node Parameter" group box.
 
-For the simple junction node, the user can inject a hydrograph from one of the gauged hydrographs associated with this node (see how to associate gauge hydrograph below).
+For the simple junction node, the user can inject a hydrograph from one of the gauged hydrographs associated with this node (see how to associate gauged hydrograph below).
 
 If the check box "Inject Gauged Hydrograph" is checked, the user must choose one of the available hydrographs in the drop-down menu. Then this hydrograph will be summed to the hydrograph coming from upstream links if any. If there is no upstream link, the output of this node will be simply the injected hydrograph, a convenient way to inject any hydrograph into a network.
 
@@ -57,11 +57,24 @@ Once this option is activated, the node's output will have a forced constant tim
 
 Note that this option is different from "Display constant time step" proposed under the result tables. With this option, only the table has the constant time step, convenient to export by copy/paste results. But here, hydrographs keep their proper time step internally and downstream.
 
-The second common option is access to the **gauged hydrograph** associated with the node by the following button:
+The second common option is access to the **gauged hydrographs** associated with the node by the following button:
 
 [[/images/hydraulicNodegaugedHydrograph.png|width=500px]]
 
+This button open the Gauged Hydrograph Manager where user can add/remove or edit hydrographs.
+
 For watershed nodes, this button leads to the same hydrographs defined by the [[watershed gauged hydrograph windows|Watershed#Gauged Hydrographs]].
+
+[[/images/gaugedHydrographsManager.png]]
+
+To add a gauged hydrograph, the user has two options:
+
+- enter manually a new hydrograph after pressing the button [[https://github.com/vcloarec/ReosProject/blob/master/images/add.svg|width=24px]]
+- Import a gauges hydrograph from a external sources using one of the data provider available (button(s) on the top left), see [[Delft-FEWS provider|Delft-FEWS provider]] and [[Hubeau provider|Hubeau-provider]].
+
+Editing a imported hydrograph is only possible if this hydrograph is imported as a copy or if the data provider of this hydrograph allow editing.
+
+All gauged hydrograph can be removed or rename.
 
 ## Routing link properties
 
@@ -72,8 +85,6 @@ Link represents a hydraulic element that transfers flow from a node to another. 
 - No transformation: no transformation.
 
 [[/images/lagRouting.png|width=500px]]
-
-
 
 ## Hydraulic 2D structure properties
 
