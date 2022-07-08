@@ -23,7 +23,7 @@ Use of buttons on the top of the page:
 
 [[https://github.com/vcloarec/ReosProject/blob/master/images/moveVertesStructure.svg|width=24px]] Switch the map tool to move vertices or holes.
 
-[[https://github.com/vcloarec/ReosProject/blob/master/images/addBoundaryCondition.svg|width=24px]] Switch the map tool to add boundary condition. A boundary condition is defined by selecting two vertices of the domain.
+[[https://github.com/vcloarec/ReosProject/blob/master/images/addBoundaryCondition.svg|width=24px]] Switch the map tool to add boundary condition. A boundary condition is defined by selecting two vertices of the domain. See [[Boundary conditions|Hydraulic-2D-Boundary-Conditions]] about editing boundary conditions.
 
 [[https://github.com/vcloarec/ReosProject/blob/master/images/generateMesh.svg|width=24px]] Generate the mesh.
 

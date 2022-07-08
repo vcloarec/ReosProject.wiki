@@ -10,6 +10,7 @@ It is a free and open-source tool. Any help for this development is welcome (cod
 - [[Hydraulic network]]
 - [[Hydraulic 2D structure (flow model) |Hydraulic-2D-structure]]
   - [[Editing 2D flow model|Hydraulic-2D-Editing-flow-model]]
+  - [[Boundary conditions|Hydraulic-2D-Boundary-Conditions]]
 - [[Delft-FEWS provider]]
 - [[Hubeau remote provider|Hubeau-provider]]
 

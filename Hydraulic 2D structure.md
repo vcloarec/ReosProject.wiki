@@ -24,6 +24,8 @@ The tool buttons on top right of the window under the name parameter allow the u
 - Change settings of vector field rendering: selection of the variable and vector displaying settings
 - Open the 3D view.
 
+Note that, if boundary conditions of the flow model are added / removed from the window to edit model (in "Structure page"), boundary conditions are edited from independent element properties windows. Indeed, in Lekan,  boundary conditions are considered as nodes part of the hydraulic network. See [[Hydraulic network|Hydraulic Network]] for more details about hydraulic network and [[Boundary conditions|Hydraulic-2D-Boundary-Conditions]].
+
 ## General settings for TELEMAC solver
 
 [[/images/engineToolButton.gif|width=290px]]
