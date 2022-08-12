@@ -19,7 +19,7 @@ Each hydraulic scheme are associated with a time configuration and a meteorologi
 
 The time configuration is "Start time" and "End time", only used for Hydraulic 2D structure, corresponding to the start time and end time of the flow 2D simulation.
 
-[[/images/hydraulicScheme.png|width=400px]]
+[[/images/hydraulicScheme.png|width=600px]]
 
 ## Build network and select elements
 
