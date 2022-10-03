@@ -51,11 +51,22 @@ For the simple junction node, the user can inject a hydrograph from one of the g
 
 If the check box "Inject Gauged Hydrograph" is checked, the user must choose one of the available hydrographs in the drop-down menu. Then this hydrograph will be summed to the hydrograph coming from upstream links if any. If there is no upstream link, the output of this node will be simply the injected hydrograph, a convenient way to inject any hydrograph into a network.
 
+**Properties depending on hydraulic scheme**
+
+- if a gauged hydrograph is injected
+- which gauged hydrograph is injected
+
 ### Watershed nodes properties
 
 For the watershed nodes, the parameters are also set in the "Node Parameter" group box. Here, the user has to choose either a runoff hydrograph (coming from the runoff hydrograph calculation see [[Watershed section|Watershed#Calculate runoff hydrographs]]) or one of the gauged hydrographs associated with the watershed (associated here, see below) or from [[watershed gauged hydrograph windows|Watershed#Gauged Hydrographs]]).
 
 [[/images/hydraulicWatershedNodeProperties.png|width=600px]]
+
+**Properties depending on hydraulic scheme**
+
+- if a gauged hydrograph is injected
+- which gauged hydrograph is injected
+- meteorological model used for runoff hydrograph calculation
 
 ### Common properties
 
@@ -98,15 +109,20 @@ Link represents a hydraulic element that transfers flow from a node to another. 
 
 [[/images/lagRouting.png|width=500px]]
 
+**Properties depending on hydraulic scheme**
+
+- method used for transformation
+- parameters of each transformation method.
+
 ## Hydraulic 2D structure properties
 
 Hydraulic 2D structure is a complete 2D flow model. This model is connected to the network by links that provide flow input. The output of the model can also be connected to the network to continue the propagation of the flow downstream in any other element.
 
 More details of this more complex element type are presented is a specific part of this documentation: [[Hydraulic 2D structure]].
 
+**Properties depending on hydraulic scheme**
 
-
-
+see [[Hydraulic 2D structure]].
 
 ## Results
 

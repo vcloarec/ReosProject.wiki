@@ -26,6 +26,10 @@ The tool buttons on top right of the window under the name parameter allow the u
 
 Note that, if boundary conditions of the flow model are added / removed from the window to edit model (in "Structure page"), boundary conditions are edited from independent element properties windows. Indeed, in Lekan,  boundary conditions are considered as nodes part of the hydraulic network. See [[Hydraulic network|Hydraulic Network]] for more details about hydraulic network and [[Boundary conditions|Hydraulic-2D-Boundary-Conditions]].
 
+**Properties depending on hydraulic scheme**
+
+- Simulation configuration and associated parameters
+
 ## General settings for TELEMAC solver
 
 [[/images/engineToolButton.gif|width=290px]]
