@@ -180,7 +180,7 @@ To change the runoff model, a right-click on the first column of its row will di
 
 [[/images/runoffHydrograph_2.png]]
 
-Each watershed can be associated with one or several runoff models, and for a specific watershed, the runoff is associated with a portion of the watershed area. The sum of each portion has to be 1.00. So, if there is only one runoff, the portion is always 1.00. With several runoff models, the watershed has to be shared between runoff models. If the portion of runoff is changed, the others' portions will be changed aromatically to have a sum of portion equal to 1.00. To help the user to set the portion for each runoff model, the user can lock a runoff model by checking the last column ( [[https://github.com/vcloarec/ReosProject/blob/master/images/runoffHydrograph.svg|width=24px]]).
+Each watershed can be associated with one or several runoff models, and for a specific watershed, the runoff is associated with a portion of the watershed area. The sum of each portion has to be 1.00. So, if there is only one runoff, the portion is always 1.00. With several runoff models, the watershed has to be shared between runoff models. If the portion of runoff is changed, the others' portions will be changed aromatically to have a sum of portion equal to 1.00. To help the user to set the portion for each runoff model, the user can lock a runoff model by checking the last column ( [[https://github.com/vcloarec/ReosProject/blob/master/images/lock.svg|width=24px]]).
 
 ## Transfer function
 
