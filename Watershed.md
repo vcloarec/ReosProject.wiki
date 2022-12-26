@@ -90,6 +90,14 @@ Because there are too many points and this profile is often too irregular, the u
 
 These parameters are used to estimate the concentration time (see below).
 
+The average slope is calculated with the following formula:
+
+[[https://github.com/vcloarec/ReosProject/blob/master/images/formulas/averageSlope.svg|height=70px]]
+
+Where:
+- L is the length of each segment
+- p is the slope of each segment
+
 The grey lines on the plot represent this theoretical profile. By default, ii is a simple line that links the extremity points of the DEM profile.
 
 The tools available to defined the theoretical profile are:
