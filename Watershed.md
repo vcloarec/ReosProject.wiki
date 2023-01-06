@@ -10,7 +10,7 @@ First, if there is no DEM registered, it is necessary to register the raster lay
 
 Then open the "Watershed Delineating Tool" [[https://github.com/vcloarec/ReosProject/blob/master/images/delineateWatershed.svg|width=24px]]. Note than the user can also load the raster DEM layer in the delineate tool window with the button on the right of the DEM selection combo box.
 
-[[/images/delineateWatershed.svg|width=400px]]
+[[/images/delineateWatershed.png|width=400px]]
 
 Be sure to be in the "Automatic from DEM" mode and choose the DEM wanted.
 
