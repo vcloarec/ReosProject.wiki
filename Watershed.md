@@ -10,17 +10,17 @@ First, if there is no DEM registered, it is necessary to register the raster lay
 
 Then open the "Watershed Delineating Tool" [[https://github.com/vcloarec/ReosProject/blob/master/images/delineateWatershed.svg|width=24px]]. Note than the user can also load the raster DEM layer in the delineate tool window with the button on the right of the DEM selection combo box.
 
-[[/images/delineateWatershed.png|width=400px]]
+[[/images/delineateWatershed.svg|width=400px]]
 
 Be sure to be in the "Automatic from DEM" mode and choose the DEM wanted.
 
 The check box "Calculate average elevation" allow the user to enable/disable this calculation during delineating if he is not interested by this parameter. Indeed, this operation can slow down the delineating.
 
-Then click on the "Draw downstream line" button [[https://github.com/vcloarec/ReosProject/blob/master/images/downStreamSelection.png|width=24px]]. Here the aim is to draw the line that intersects the flow on the downstream extremity of the watershed. So, draw this line on the map. Right-click to finish the drawing.
+Then click on the "Draw downstream line" button [[https://github.com/vcloarec/ReosProject/blob/master/images/downStreamSelection.svg|width=24px]]. Here the aim is to draw the line that intersects the flow on the downstream extremity of the watershed. So, draw this line on the map. Right-click to finish the drawing.
 
 If the first watershed delineated or the new delineating is outside any already delineated watershed, it is necessary to choose an estimated extent of the watershed. It is necessary to avoid the algorithm to consider all the raster DEM, which would take too much time.
 
-If necessary, the map tool  [[https://github.com/vcloarec/ReosProject/blob/master/images/extentWatershedSelection.png]] is automatically selected, so draw the rectangle on the map (keep press the left button and release once the extent is defined).
+If necessary, the map tool  [[https://github.com/vcloarec/ReosProject/blob/master/images/extentWatershedSelection.svg]] is automatically selected, so draw the rectangle on the map (keep press the left button and release once the extent is defined).
 
 Then press the "Delineate Watershed" button (if everything is OK, this button is now enabled), and the watershed will be delineated.
 
@@ -32,7 +32,7 @@ To delineate other watersheds, repeat the process.
 
 Note that if the downstream line is drawn in an existing automatically delineated watershed with the **same** raster DEM, the algorithm will use the previous calculation to delineate the new one, that why it is faster to delineate a subwatershed. There is no need to draw an estimated extent.
 
-There is also the possibility to use burning lines [[https://github.com/vcloarec/ReosProject/blob/master/images/burningLine.png]]. With these lines, the DEM level will be burnt on the line; that is to say, the level on each point will be interpolated between the level of the extremity of the burning line. This could be useful, for example, to go through road embankments, DEM imprecision or errors.
+There is also the possibility to use burning lines [[https://github.com/vcloarec/ReosProject/blob/master/images/burningLine.svg]]. With these lines, the DEM level will be burnt on the line; that is to say, the level on each point will be interpolated between the level of the extremity of the burning line. This could be useful, for example, to go through road embankments, DEM imprecision or errors.
 
 ## Delineate watershed manually
 
@@ -109,7 +109,7 @@ It is also possible to edit or add vertices in the table on the right.
 
 # Concentration time
 
-[[/images/concentrationTime.png|width=400px]]
+[[/images/concentrationTime.svg|width=400px]]
 
 The window Concentration Time, opened with the button [[https://github.com/vcloarec/ReosProject/blob/master/images/concentrationTimeWatershed.svg|width=24px]] of the watershed tree, allows the user to calculate the concentration time of each watershed.
 
