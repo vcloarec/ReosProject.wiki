@@ -30,6 +30,15 @@ Note that, if boundary conditions of the flow model are added / removed from the
 
 - Simulation configuration and associated parameters
 
+## Supported flow 2D model engines
+
+| Engine |   Creation | Import| Mesh frame editing|Boundary condition editing|Model export|
+|--------|------------|-------|-------------------|--------------------------|------------|
+| TELEMAC|     Yes    | No    | Yes               |Yes                       | Yes        |
+| HEC-RAS|     No     | Yes   | No                |Yes                       | No         |
+
+
+
 ## General settings for TELEMAC solver
 
 [[/images/engineToolButton.gif|width=290px]]
