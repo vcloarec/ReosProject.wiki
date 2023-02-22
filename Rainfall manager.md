@@ -1,17 +1,18 @@
-The rainfall manager is where the user can store rainfall data (gauged rainfall, IDF curves) and create synthetic rainfall.
+The rainfall manager is where the user can store rainfall data (gauged rainfall, IDF curves, gridded rainfall) and create synthetic rainfall.
 
-All the rainfall manager data are saved on the disk under a specific file that is still the same with any projects. This allows keeping rainfall from one project to others. When opening Lekan (new project or with an existing project), the rainfall manager load always the same file and this file is the last saved one. It is also possible to open another file, and then this one will be loaded by default for the next start of Lekan. But it is recommended to work with the same file to avoid bad reference to a rainfall if the user changes the file during editing a project.
+The rainfall manager data are saved on the disk under a specific file that is still the same with any projects. Files of external data imported in the rainfall manager have their path saved as relative path. This allows keeping rainfall from one project to others. When opening Lekan (new project or with an existing project), the rainfall manager load always the same file and this file is the last saved one. It is also possible to open another file, and then this one will be loaded by default for the next start of Lekan. But it is recommended to work with the same file to avoid bad reference to a rainfall if the user changes the file during editing a project.
 
 [[/images/rainfallTree.png]]
 
 The rainfall manager is a tree of different types of element:
 
-- Zone: this type represents a geographical zone (what the user wants: country, region...). A zone can contain other zones or stations.
+- Zone: this type represents a geographical zone (what the user wants: country, region...). A zone can contain other zones, stations or gridded rainfall.
 - Station: this type, that can be locaized by a point in the map, contains the rainfall data: gauged rainfalls, IDF curves and/or synthetic rainfalls
 - IDF curves: element that contains Intensity Duration curves
 - Intensity Duration Curve: parametric equation used to obtain the intensity of rainfall depending on its duration
 - Gauged rainfall: rainfall data with constant time step that can be filled manually by user or imported from files
 - Synthetic rainfall: rainfall that is designed depending on Intensity Duration curve(s) and/or other parameters
+- Gridded rainfall: rainfall defined spatially by values on a grid of fixed resolution and for different time step. These data are uualy coming from radar or forecast model.
 
 Zones, stations and IDF curves elements are container of data. These elements are only defined by a name and a description (optional).
 
@@ -117,4 +118,25 @@ To designed this rainfall, the user has to set:
 - an Intensity Duration curve for the intense duration and another for the total duration, the user can choose them from the existing one by pushing the buttons [[https://github.com/vcloarec/ReosProject/blob/master/images/intensityDurationCurve.svg|width=24px]]
 - an eccentricity coefficient, between 0 and 1, 0.5 is for a central peak.
 
-#  
+## Gridded rainfall
+
+Also called gridded precipitation, this data is based on a grid with a fixed resolution where values vary spatially and temporaly following time step. These data are usually coming from radar or forecast models. These type of data can be imported to Lekan and then used by applying these rainfall on watershed or 2D flow model that support gridded precipitation. 
+
+### Import gridded rainfall
+The supported format of gridded rainfall that can be read by Lekan are the following:
+
+- COMEPHORE (TIFF files): radar hourly gridded rainfall from Météo-France.
+- GRIB2 format: the user has to specify the variable corresponding to the rainfall and the type of provided data (cummulative heigth, incremental heigth or intensity).
+- DSS format: the format used by HEC softwares to store data, notably gridded precipitation.
+
+To import a rainfall the user can right click on the zone and choose "Import gridded rainfall" on the context menu. Then, after choosing a compatible file, specific format options can be set and the gridded rainfall is visible on a map. The user can also set the color of its choice.
+
+### Export gridded rainfall
+
+All imported rainfall can be exported, allowing the user to convert any format to the  writable format. For now, only DSS format is writable by Lekan.
+To export a rainfall, the user right clicks on the gridded rainfall and choose "Export gridded rainfall". Then different option can be set to export the rainfall:
+
+- Coordinate reference system
+- Extent of the rainfall
+- Resolution
+- Start and end time to export
