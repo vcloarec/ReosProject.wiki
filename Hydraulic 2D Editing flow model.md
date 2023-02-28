@@ -107,26 +107,5 @@ To remove a polygon or a part of it, just select the "Default" class and draw a 
 
 ## Simulation configuration
 
-On this page, the user can handle different simulation configurations. The first step is to add an new configuration with the button [[https://github.com/vcloarec/ReosProject/blob/master/images/add.svg|width=24px]]. The parameters of a simulation configuration depend on the solver. 
+On this page, the user can handle simulation configurations. Depending of the origin of the structure, user can add/remove configuration with the button [[https://github.com/vcloarec/ReosProject/blob/master/images/add.svg|width=24px]] and [[https://github.com/vcloarec/ReosProject/blob/master/images/remove.svg|width=24px]]. The parameters of a simulation configuration are specific to the engine chosen.
 
-For the TELEMAC 2D solver, parameters are described below.
-
-### Time parameters
-
-- Time step: time step use by the solver
-- Output period of 2D results: number of time step between two 2D result dataset that will be recorded.
-- Output period for hydrograph: number of time step between two hydrograph values that will be recorded
-
-### Initial conditions
-
-The user can choose following initial conditions types:
-
-- Constant water level, no velocity: a constant static water level is apply on the whole mesh at the start of the simulation.
-- From other hydraulic scheme: all the variable at the start of the simulation come from a result of another simulation of the same model run in another hydraulic scheme
-- Interpolation line: for the whole mesh, static water level values interpolated from two values at the ends of a line drawn on the map, as in the following diagram:
-
-[[/images/interpolationLine.svg|width=800px]]
-
-### Numerical options
-
-- equation scheme use by the solver : Finite Element or Finite Volume

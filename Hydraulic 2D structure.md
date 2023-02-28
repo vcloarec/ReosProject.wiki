@@ -27,7 +27,6 @@ Clicking on this arrow bring up a menu with a line "Import Structure 2D". If the
 
 The user can choose which simulation engine to import and simulation engine specific settings will be available.
 
-
 ## Hydraulic 2D Structure properties
 
 The entry to Hydraulic 2D Structure is through the properties window of this element (see [[Hydraulic network|Hydraulic Network#build-network-and-select elements]]).
@@ -50,26 +49,37 @@ Note that, if boundary conditions of the flow model are added / removed from the
 
 ## Supported flow 2D model engines
 
-| Engine |   Creation | Import | Mesh frame editing|Boundary condition editing|Model export| Run simulation|
-|--------|------------|--------|-------------------|--------------------------|------------|---------------|
-| TELEMAC|     **Yes**| No     | **Yes   **        |**Yes**                   | **Yes**    | **Yes**       |
-| HEC-RAS|     No     | **Yes**| No                |**Yes**                   | No         | **Yes**       |
+| Engine |   Creation | Import | Mesh frame editing|Add/remove boundary conditions|Boundary conditions editing|Model export| Run simulation|
+|--------|------------|--------|-------------------|------------------------------|---------------------------|------------|---------------|
+| TELEMAC|     **Yes**| No     | **Yes   **        |**Yes**                       |**Yes**                    | **Yes**    | **Yes**       |
+| HEC-RAS|     No     | **Yes**| No                |No                            |**Yes**                    | No         | **Yes**       |
+
+- _Creation_: User can create a new 2D flow model from scratch.
+
+- _Import_: An existing model can be imported.
+
+- _Mesh frame editing_: The mesh frame of the structure can be edited.
+
+- _Add/remove boundary conditions_: Boundary conditions can be added to the model and removed.
+
+- _Boundary condition editing_: Boundary conditions type can be changed and the condition fonfiguration can be changed.
+
+- _Model export_: The structure 2D can be exported to be run externally.
+
+- _Run simulation_: The model of the structure can be run from Lekan. 
 
 
-Creation: User can create a new 2D flow model from scratch.
+Specific documentation for using these engines in Lekan is provided in dedicated pages:
 
-Import: An existing model can be imported in Lekan.
-Mesh
+- [[Hydraulic 2D TELEMAC]]
 
-## General settings for TELEMAC solver
+## General settings
+
+Depending of simulation engines, some general settings can be necessary to run simulation.
 
 [[/images/engineToolButton.gif|width=290px]]
 
-To run TELEMAC simulation from Lekan, it is necessary to setup information in the following window:
-
-If the TELEMAC configuration does not support parallelization, the CPU Usage count has to be set to 1.
-
-[[/images/telemacEngineSettings.png|width=500px]]
+Choosing "Engine Settings" in the menu above leads to open a windows with general settings specific to the current simulation of 2D structure.
 
 
 
