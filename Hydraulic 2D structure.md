@@ -69,9 +69,10 @@ Note that, if boundary conditions of the flow model are added / removed from the
 - _Run simulation_: The model of the structure can be run from Lekan. 
 
 
-Specific documentation for using these engines in Lekan is provided in dedicated pages:
+Specific documentation on the use of these engines in Lekan is provided in dedicated pages:
 
-- [[Hydraulic 2D TELEMAC]]
+- [[TELEMAC|Hydraulic 2D TELEMAC]]
+- [[HEC-RAS|Hydraulic 2D HEC-RAS]]
 
 ## General settings
 
