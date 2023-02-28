@@ -1,14 +1,32 @@
-Available since experimental [[version 2.2.90|https://github.com/vcloarec/ReosProject/releases/download/2.2.90/Lekan-2.2.90-install-win64.exe ]]
+Available for version 2.2.9X or later.
 
-Hydraulic 2D structure are a hydraulic network element that represent a complete flow 2D model. As a part of a hydaulic network, its boundary conditions can be connected to other part of the network by hydraulic network link.
+Hydraulic 2D structure are a hydraulic network element that represent a complete flow 2D model. As a part of a hydaulic network, its boundary conditions can be connected to other part of the network by hydraulic network link. 2D models of different type can be connected, one sending output hydrograph to other one as input.
 
-## Create new Hydraulic 2D Structure
+## Add a new Hydraulic 2D Structure
+
+There are two ways to add a new hydraulic 2D structure to the Lekan project:
+
+- Create a new hydraulic structure from scratch
+- Import a existing 2D flow model defined externally
+
+### Create a new hydraulic structure from scratch
 
 To create a new Hydraulic 2D Structure, the user has to select the map tool "Structure 2D":
 
 [[/images/hydraulic2DStructureMapTool.png|width=2=300px]]
 
-With this tool, the user has to delineate the domain of the model by digitizing on the map. Note that a right click on an existing vector layer polygon feature allow the user to defined the domain by this polygon.
+With this tool, the user has to delineate the domain of the model by digitizing on the map. Note that a right click on an existing vector layer polygon feature allow the user to defined the domain with this polygon.
+
+### Import a existing 2D flow model
+
+If importing a 2D structure is possible (if at least one available simulation engine supports import), an arrow is displayed on the right of the button [[https://github.com/vcloarec/ReosProject/blob/master/images/addHydraulicStructure2D.svg|width=24px]].
+
+Clicking on this arrow bring up a menu with a line "Import Structure 2D". If the user choose this line, the following window appears (here for HEC-RAS):
+
+[[/images/importStructure2dWidget.png|width=350px]]
+
+The user can choose which simulation engine to import and simulation engine specific settings will be available.
+
 
 ## Hydraulic 2D Structure properties
 
@@ -32,12 +50,16 @@ Note that, if boundary conditions of the flow model are added / removed from the
 
 ## Supported flow 2D model engines
 
-| Engine |   Creation | Import| Mesh frame editing|Boundary condition editing|Model export|
-|--------|------------|-------|-------------------|--------------------------|------------|
-| TELEMAC|     Yes    | No    | Yes               |Yes                       | Yes        |
-| HEC-RAS|     No     | Yes   | No                |Yes                       | No         |
+| Engine |   Creation | Import | Mesh frame editing|Boundary condition editing|Model export| Run simulation|
+|--------|------------|--------|-------------------|--------------------------|------------|---------------|
+| TELEMAC|     **Yes**| No     | **Yes   **        |**Yes**                   | **Yes**    | **Yes**       |
+| HEC-RAS|     No     | **Yes**| No                |**Yes**                   | No         | **Yes**       |
 
 
+Creation: User can create a new 2D flow model from scratch.
+
+Import: An existing model can be imported in Lekan.
+Mesh
 
 ## General settings for TELEMAC solver
 

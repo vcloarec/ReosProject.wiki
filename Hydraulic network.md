@@ -7,7 +7,7 @@ Lekan supports the following nodes for simulation:
 
 The links supported are routing links, which are elements that transform input hydrograph to output hydrograph for simulating flow propagation.
 
-It is also possible to integrate to the network a complete 2D flow model that will take as input and output the connected links.
+It is also possible to integrate to the network a complete 2D flow models that will take as input and output the connected links.
 
 ## Hydraulic Scheme
 
@@ -15,9 +15,8 @@ An hydraulic scheme can be seen as a configuration of the hydraulic network. Pro
 
 User can add new hydraulic scheme with the button [[https://github.com/vcloarec/ReosProject/blob/master/images/add.svg|width=24px]] and remove the current one by pressing thebutton  [[https://github.com/vcloarec/ReosProject/blob/master/images/remove.svg|width=24px]].
 
-Each hydraulic scheme are associated with a time configuration and a meteorological model that will be use for runoff hydrograph calculation (see [Watershed |Watershed]]) for the whole network. These settings can be changed after pressing the button [[https://github.com/vcloarec/ReosProject/blob/master/images/settings.svg|width=24px]].
+Each hydraulic scheme are associated with a meteorological model that will be use for runoff hydrograph calculation (see [Watershed |Watershed]]) for the whole network. These settings can be changed after pressing the button [[https://github.com/vcloarec/ReosProject/blob/master/images/settings.svg|width=24px]].
 
-The time configuration is "Start time" and "End time", only used for Hydraulic 2D structure, corresponding to the start time and end time of the flow 2D simulation.
 
 [[/images/hydraulicScheme.png|width=600px]]
 
