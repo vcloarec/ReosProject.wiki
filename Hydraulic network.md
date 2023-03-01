@@ -18,7 +18,7 @@ User can add new hydraulic scheme with the button [[https://github.com/vcloarec/
 Each hydraulic scheme are associated with a meteorological model that will be use for runoff hydrograph calculation (see [Watershed |Watershed]]) for the whole network. These settings can be changed after pressing the button [[https://github.com/vcloarec/ReosProject/blob/master/images/settings.svg|width=24px]].
 
 
-[[/images/hydraulicScheme.png|width=600px]]
+[[/images/hydraulicScheme.png|width=330px]]
 
 ## Build network and select elements
 
