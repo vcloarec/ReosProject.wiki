@@ -109,7 +109,7 @@ It is also possible to edit or add vertices in the table on the right.
 
 # Concentration time
 
-[[/images/concentrationTime.svg|width=400px]]
+[[/images/concentrationTime.png|width=400px]]
 
 The window Concentration Time, opened with the button [[https://github.com/vcloarec/ReosProject/blob/master/images/concentrationTimeWatershed.svg|width=24px]] of the watershed tree, allows the user to calculate the concentration time of each watershed.
 
