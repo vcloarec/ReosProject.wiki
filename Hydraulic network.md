@@ -11,7 +11,7 @@ It is also possible to integrate to the network a complete 2D flow models that w
 
 ## Hydraulic Scheme
 
-An hydraulic scheme can be seen as a configuration of the hydraulic network. Project can have several hydraulic scheme and some parameters of elements of the hydraulic network can vary from hydraulic scheme to other one.
+An hydraulic scheme can be seen as a configuration of the hydraulic network. Project can have several hydraulic schemes and some parameters of elements of the hydraulic network can vary from hydraulic scheme to other one.
 
 User can add new hydraulic scheme with the button [[https://github.com/vcloarec/ReosProject/blob/master/images/add.svg|width=24px]] and remove the current one by pressing thebutton  [[https://github.com/vcloarec/ReosProject/blob/master/images/remove.svg|width=24px]].
 
@@ -36,7 +36,7 @@ Once junction nodes are created, the user can move them with the "Move Hydrograp
 
 Selecting elements (node or link) on the map after activating the "Select hydraulic Element" map tool [[https://github.com/vcloarec/ReosProject/blob/master/images/selectHydraulicElement.svg|width=24px]], allow the user to display and edit the name of the element.
 
-Once an element is selected, the user can also open the properties windows of this element by clicking on the "Hydraulic Element Properties" button [[https://github.com/vcloarec/ReosProject/blob/master/images/hydraulicProperties.svg|width=24px]]
+Once an element is selected, the user can also open the properties windows of this element by clicking on the "Hydraulic Element Properties" button [[https://github.com/vcloarec/ReosProject/blob/master/images/hydraulicProperties.svg|width=24px]] or by double-clicking on the element.
 
 ## Nodes properties
 

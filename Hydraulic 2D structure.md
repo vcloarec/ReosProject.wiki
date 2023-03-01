@@ -49,10 +49,10 @@ Note that, if boundary conditions of the flow model are added / removed from the
 
 ## Supported flow 2D model engines
 
-| Engine |   Creation | Import | Mesh frame editing|Add/remove boundary conditions|Boundary conditions editing|Model export| Run simulation|
-|--------|------------|--------|-------------------|------------------------------|---------------------------|------------|---------------|
-| TELEMAC|     **Yes**| No     | **Yes   **        |**Yes**                       |**Yes**                    | **Yes**    | **Yes**       |
-| HEC-RAS|     No     | **Yes**| No                |No                            |**Yes**                    | No         | **Yes**       |
+| Engine |   Creation | Import  | Mesh frame editing|Add/remove boundary conditions|Boundary conditions editing|Model export| Run simulation|
+|--------|------------|---------|-------------------|------------------------------|---------------------------|------------|---------------|
+| TELEMAC| **Yes**    | No      | **Yes**           |**Yes**                       |**Yes**                    | **Yes**    | **Yes**       |
+| HEC-RAS| No         | **Yes** | No                |No                            |**Yes**                    | No         | **Yes**       |
 
 - _Creation_: User can create a new 2D flow model from scratch.
 
