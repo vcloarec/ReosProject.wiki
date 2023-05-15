@@ -12,7 +12,7 @@ The rainfall manager is a tree of different types of element:
 - Intensity Duration Curve: parametric equation used to obtain the intensity of rainfall depending on its duration
 - Gauged rainfall: rainfall data with constant time step that can be filled manually by user or imported from files
 - Synthetic rainfall: rainfall that is designed depending on Intensity Duration curve(s) and/or other parameters
-- Gridded rainfall: rainfall defined spatially by values on a grid of fixed resolution and for different time step. These data are uualy coming from radar or forecast model.
+- Gridded rainfall: rainfall defined spatially by values on a grid of fixed resolution and for different time step. These data are usualy coming from radar or forecast model.
 
 Zones, stations and IDF curves elements are container of data. These elements are only defined by a name and a description (optional).
 
